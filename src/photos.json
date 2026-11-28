@@ -1,0 +1,434 @@
+{
+ "Alex Jones": {
+  "file": "photos/000.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jones%2C_Alex_%282024%29.jpg",
+  "artist": "Gage Skidmore from Surprise, AZ, United States of America",
+  "license": "CC BY-SA 2.0"
+ },
+ "Ben Shapiro": {
+  "file": "photos/001.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ben_Shapiro_December_2025_%28cropped%29.jpg",
+  "artist": "Gage Skidmore",
+  "license": "CC BY-SA 4.0"
+ },
+ "Donald Trump": {
+  "file": "photos/002.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+  "artist": "Daniel Torok",
+  "license": "Public domain"
+ },
+ "Sebastian Maniscalco": {
+  "file": "photos/003.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sebastian_Maniscalco_2018.jpg",
+  "artist": "PACK EXPO: The World's Premier Packaging and Processing Trade Show",
+  "license": "CC BY 3.0"
+ },
+ "Bernie Sanders": {
+  "file": "photos/004.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bernie_Sanders_February_2026_%28cropped%29.jpg",
+  "artist": "Anderseidesvik",
+  "license": "CC BY-SA 4.0"
+ },
+ "RFK Jr.": {
+  "file": "photos/005.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Jr.%2C_official_portrait_%282025%29_%28cropped_3-4%29_%28b%29.jpg",
+  "artist": "U.S. Department of Health and Human Services",
+  "license": "Public domain"
+ },
+ "Norm Macdonald": {
+  "file": "photos/006.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Norm_MacDonald_%2826378045703%29_%28cropped%29.jpg",
+  "artist": "Greg2600",
+  "license": "CC BY-SA 2.0"
+ },
+ "Arnold Schwarzenegger": {
+  "file": "photos/007.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Arnold_Schwarzenegger_-_Austrian_World_Summit_2026_BHO-2906.jpg",
+  "artist": "Bernhard Holub",
+  "license": "CC BY-SA 4.0"
+ },
+ "Jordan Peterson": {
+  "file": "photos/008.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jordan_Peterson_in_2018_%283x4_cropped%29.jpg",
+  "artist": "Gage Skidmore from Peoria, AZ, United States of America",
+  "license": "CC BY-SA 2.0"
+ },
+ "Jason Statham": {
+  "file": "photos/009.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jason_Statham_2018.jpg",
+  "artist": "MTV International",
+  "license": "CC BY 3.0"
+ },
+ "Seth Rogen": {
+  "file": "photos/010.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Seth_Rogen_at_Toronto_International_Film_Festival_2026_-_8.jpg",
+  "artist": "Jay Dixit",
+  "license": "CC BY-SA 4.0"
+ },
+ "Slavoj Žižek": {
+  "file": "photos/011.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Slavoj_%C5%BDi%C5%BEek-5229.jpg",
+  "artist": "Harald Krichel",
+  "license": "CC BY-SA 4.0"
+ },
+ "Peter Thiel": {
+  "file": "photos/012.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Peter_Thiel_by_Gage_Skidmore.jpg",
+  "artist": "Gage Skidmore",
+  "license": "CC BY-SA 3.0"
+ },
+ "Elon Musk": {
+  "file": "photos/013.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Elon_Musk_-_54820081119_%28cropped%29.jpg",
+  "artist": "Gage Skidmore",
+  "license": "CC BY-SA 4.0"
+ },
+ "Bill Gates": {
+  "file": "photos/014.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bill_Gates_at_the_European_Commission_-_P067383-987995_%28cropped%29_5.jpg",
+  "artist": "Bogdan Hoyaux / European Union",
+  "license": "CC BY 4.0"
+ },
+ "Bob Einstein": {
+  "file": "photos/015.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bob_Einstein_1970.JPG",
+  "artist": "ABC Television",
+  "license": "Public domain"
+ },
+ "Tony Soprano": {
+  "file": "photos/016.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:James_Gandolfini_%40_Toronto_International_Film_Festival_2011.jpg",
+  "artist": "gdcgraphics",
+  "license": "CC BY-SA 2.0"
+ },
+ "Jerry Seinfeld": {
+  "file": "photos/017.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jerry_Seinfeld_2023.jpg",
+  "artist": "Zafrir Keren - צפריר קרן",
+  "license": "CC BY-SA 3.0"
+ },
+ "Nic Cage": {
+  "file": "photos/018.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Nicolas_Cage_at_Los_Angeles_Comic_Con_2026-2.jpg",
+  "artist": "Kevin Paul",
+  "license": "CC BY 4.0"
+ },
+ "John Kennedy": {
+  "file": "photos/019.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:John_F._Kennedy%2C_White_House_color_photo_portrait.jpg",
+  "artist": "Cecil W. Stoughton",
+  "license": "Public domain"
+ },
+ "John Oliver": {
+  "file": "photos/020.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:John_Oliver_November_2016.jpg",
+  "artist": "Neil Grabowsky / Montclair Film Festival",
+  "license": "CC BY 2.0"
+ },
+ "Bill Burr": {
+  "file": "photos/021.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bill_Burr_by_Gage_Skidmore.jpg",
+  "artist": "Gage Skidmore",
+  "license": "CC BY-SA 3.0"
+ },
+ "Anthony Jeselnik": {
+  "file": "photos/022.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Anthony_Jeselnik_in_2012.jpg",
+  "artist": "Rooster T Feathers Comedy Club on YouTube",
+  "license": "CC BY 3.0"
+ },
+ "Gary Vaynerchuk": {
+  "file": "photos/023.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Gary_Vaynerchuk_public_domain.jpg",
+  "artist": "Vaynermedia",
+  "license": "CC0"
+ },
+ "Alex Karp": {
+  "file": "photos/024.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Alex_Karp_attends_AI_Summit_%2853302457013%29_4-5_ratio.jpg",
+  "artist": "UK Government",
+  "license": "CC BY 2.0"
+ },
+ "Rodney Dangerfield": {
+  "file": "photos/025.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Rodney_Dangerfield_1972-1.jpg",
+  "artist": "Press photo, photographer unknown",
+  "license": "Public domain"
+ },
+ "Robert De Niro": {
+  "file": "photos/026.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Robert_de_Niro_Cannes_Film_Festival_%283x4_cropped%29.jpg",
+  "artist": "Harald Krichel",
+  "license": "CC BY-SA 4.0"
+ },
+ "Mark Normand": {
+  "file": "photos/027.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mark_Normand_on_Neal_Breannan%27s_podcast.png",
+  "artist": "Neal Brennan podcast on YouTube",
+  "license": "CC BY 4.0"
+ },
+ "Sam Kinison": {
+  "file": "photos/028.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sam_Kinison.jpg",
+  "artist": "The World Famous Comedy Store",
+  "license": "CC BY-SA 2.0"
+ },
+ "Woody Allen": {
+  "file": "photos/029.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Woody_Allen_Cannes_2016.jpg",
+  "artist": "Georges Biard",
+  "license": "CC BY-SA 3.0"
+ },
+ "Regis Philbin": {
+  "file": "photos/030.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Regis_Philbin_at_the_2009_Tribeca_Film_Festival.jpg",
+  "artist": "David Shankbone",
+  "license": "CC BY 3.0"
+ },
+ "Billy Bob Thornton": {
+  "file": "photos/031.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Billy_Bob_Thornton_2017_%28cropped%29.jpg",
+  "artist": "Emmanuelle CHOUSSY",
+  "license": "CC BY-SA 4.0"
+ },
+ "Gilbert Gottfried": {
+  "file": "photos/032.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Gilbert_Gottfreid_1999.jpg",
+  "artist": "Kingkongphoto &amp; www.celebrity-photos.com from Laurel Maryland, USA",
+  "license": "CC BY-SA 2.0"
+ },
+ "John C. Reilly as Steve Brule": {
+  "file": "photos/033.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:John_C._Reilly_%2843646997525%29_%28cropped_2%29.jpg",
+  "artist": "John Bauld from Toronto, Canada",
+  "license": "CC BY 2.0"
+ },
+ "Lewis Black": {
+  "file": "photos/034.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lewis_Black_Aviano_2.jpg",
+  "artist": "U.S. Air Force photo/Staff Sgt. Michael R. Holzworth",
+  "license": "Public domain"
+ },
+ "Christopher Walken": {
+  "file": "photos/035.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Christopher_Walken_2018.jpg",
+  "artist": "Pierre Vogel",
+  "license": "CC BY-SA 4.0"
+ },
+ "David Lynch": {
+  "file": "photos/036.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:David_Lynch_%281990%29.jpg",
+  "artist": "Alan Light",
+  "license": "CC BY 2.0"
+ },
+ "Peter Lorre": {
+  "file": "photos/037.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Peter_Lorre_Portrait_Still.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain"
+ },
+ "Pat Buttram": {
+  "file": "photos/038.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pat_Buttram_infobox_crop.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain"
+ },
+ "Larry the Cable Guy": {
+  "file": "photos/039.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Larry_the_Cable_Guy.jpg",
+  "artist": "Aja2104; modified by User:Kubigula",
+  "license": "Public domain"
+ },
+ "Mike Tyson": {
+  "file": "photos/040.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mike_Tyson_Photo_Op_GalaxyCon_Austin_2023.jpg",
+  "artist": "Super Festivals",
+  "license": "CC BY 2.0"
+ },
+ "Tracy Morgan": {
+  "file": "photos/041.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:TracyMorgan-byPhilipRomano3.jpg",
+  "artist": "PhilipRomano",
+  "license": "CC BY-SA 4.0"
+ },
+ "Chris Tucker": {
+  "file": "photos/042.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Chris_Tucker_by_Gage_Skidmore.jpg",
+  "artist": "Gage Skidmore",
+  "license": "CC BY-SA 3.0"
+ },
+ "Wanda Sykes": {
+  "file": "photos/043.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wanda_Sykes_2010_GLAAD_Media_Awards.jpg",
+  "artist": "Greg Hernandez",
+  "license": "CC BY 2.0"
+ },
+ "Pete Davidson": {
+  "file": "photos/044.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pete_Davidson_portrait_%28cropped%29.png",
+  "artist": "LaVar James",
+  "license": "CC BY-SA 4.0"
+ },
+ "Ray Romano": {
+  "file": "photos/045.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ray_Romano_2014.jpg",
+  "artist": "SAMHSA",
+  "license": "Public domain"
+ },
+ "Barack Obama": {
+  "file": "photos/046.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama.jpg",
+  "artist": "Official White House Photo by Pete Souza",
+  "license": "Public domain"
+ },
+ "Jon Lovitz": {
+  "file": "photos/047.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jon_Lovitz_Mercedes-Benz_Carousel_of_Hope_Gala_2014_%28cropped%29.jpg",
+  "artist": "Neon Tommy",
+  "license": "CC BY-SA 2.0"
+ },
+ "Jesse Ventura": {
+  "file": "photos/048.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jesse_Ventura_2024_%283x4_cropped_b%29.jpg",
+  "artist": "Gage Skidmore from Surprise, AZ, United States of America",
+  "license": "CC BY-SA 2.0"
+ },
+ "Rick Rubin": {
+  "file": "photos/049.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:RickRubinSept09.jpg",
+  "artist": "jasontheexploder at https://www.flickr.com/photos/26251139@N00/",
+  "license": "CC BY 3.0"
+ },
+ "Jim Carrey": {
+  "file": "photos/050.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jim_Carrey_in_2020.png",
+  "artist": "Dulce Osuna",
+  "license": "CC BY 3.0"
+ },
+ "George Carlin": {
+  "file": "photos/051.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:George_Carlin_1975_%28Little_David_Records%29_Publicity_%28cropped%29.jpg",
+  "artist": "Little David Records",
+  "license": "Public domain"
+ },
+ "Vince Vaughn": {
+  "file": "photos/052.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Actor_Vince_Vaughn_%282025%29_%28cropped%29.jpg",
+  "artist": "The White House",
+  "license": "Public domain"
+ },
+ "Joe Pesci": {
+  "file": "photos/053.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:JoePesci-2009.jpg",
+  "artist": "yausser",
+  "license": "CC BY 2.0"
+ },
+ "John Huston": {
+  "file": "photos/054.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:John_Huston_1979.jpg",
+  "artist": "Unknown authorUnknown author, distributed by: Embassy Pictures",
+  "license": "Public domain"
+ },
+ "Michael Caine": {
+  "file": "photos/055.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sir_Michael_Caine%2C_28th_EFA_Awards_2015%2C_Berlin_%28cropped%29.jpg",
+  "artist": "TonkBerlin",
+  "license": "CC BY-SA 4.0"
+ },
+ "Robin Williams": {
+  "file": "photos/056.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Robin_Williams_1996_%28cropped%29_2.jpg",
+  "artist": "Kingkongphoto &amp; www.celebrity-photos.com from Laurel, Maryland, USA",
+  "license": "CC BY-SA 2.0"
+ },
+ "Jiminy Glick": {
+  "file": "photos/057.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Martin_Short_2021_2.jpg",
+  "artist": "Martin Lustre",
+  "license": "CC BY-SA 4.0"
+ },
+ "Jeff Bridges": {
+  "file": "photos/058.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jeff_Bridges_by_Gage_Skidmore_4.jpg",
+  "artist": "Gage Skidmore",
+  "license": "CC BY-SA 3.0"
+ },
+ "Joey Diaz": {
+  "file": "photos/059.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Joey_Diaz_%28cropped%29.jpg",
+  "artist": "Febrezey2011",
+  "license": "CC BY-SA 4.0"
+ },
+ "David Letterman": {
+  "file": "photos/060.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Celebration_of_Service_160505-F-HS721-010_%28cropped%29_%28cropped%29.jpg",
+  "artist": "Staff Sgt. Kat Justen",
+  "license": "Public domain"
+ },
+ "David Attenborough": {
+  "file": "photos/061.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:David_Attenborough_in_2025.jpg",
+  "artist": "https://www.flickr.com/photos/ukgov/",
+  "license": "OGL 3"
+ },
+ "Vin Diesel": {
+  "file": "photos/062.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Vin_Diesel_by_Gage_Skidmore_2.jpg",
+  "artist": "Gage Skidmore",
+  "license": "CC BY-SA 3.0"
+ },
+ "George Costanza": {
+  "file": "photos/063.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jason_Alexander_-_2009_%28cropped%29.jpg",
+  "artist": "flipchip / LasVegasVegas.com",
+  "license": "CC BY-SA 3.0"
+ },
+ "Al Pacino": {
+  "file": "photos/064.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Al_Pacino_-_Killing_Castro_-_Q%26A_-_Tribeca_2026_-_by_%40JJxFile-23_%28cropped%29.jpg",
+  "artist": "Jorge Jaramillo",
+  "license": "CC BY-SA 4.0"
+ },
+ "Owen Wilson": {
+  "file": "photos/065.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:OwenWilson-byPhilipRomano.jpg",
+  "artist": "PhilipRomano",
+  "license": "CC BY-SA 4.0"
+ },
+ "Matthew McConaughey": {
+  "file": "photos/066.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Matthew_McConaughey_at_the_2025_Toronto_Film_Festival_%283x4_cropped%29.jpg",
+  "artist": "Gabriel Hutchinson",
+  "license": "CC BY-SA 4.0"
+ },
+ "Jeff Goldblum": {
+  "file": "photos/067.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jeff_Goldblum_by_Gage_Skidmore_3.jpg",
+  "artist": "Gage Skidmore",
+  "license": "CC BY-SA 3.0"
+ },
+ "Sean Connery": {
+  "file": "photos/068.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sean_Connery_as_James_Bond_at_Switzerland_1964_%28two_thirds_crop%29.jpg",
+  "artist": "Unknown authorUnknown author – Comet Photo AG (Zürich)",
+  "license": "CC BY-SA 4.0"
+ },
+ "Jay Leno": {
+  "file": "photos/069.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jay_Leno_2019_crop.jpg",
+  "artist": "US mission to the European Union",
+  "license": "Public domain"
+ },
+ "Sylvester Stallone": {
+  "file": "photos/070.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:P20251206DT-0472_%283x4_cropped_on_Stallone_with_moderate_headroom%29.jpg",
+  "artist": "The White House",
+  "license": "Public domain"
+ },
+ "Joe Biden": {
+  "file": "photos/071.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Joe_Biden_presidential_portrait.jpg",
+  "artist": "Adam Schultz",
+  "license": "Public domain"
+ }
+}

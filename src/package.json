@@ -1,0 +1,9 @@
+{
+  "name": "impressions-roulette-build",
+  "private": true,
+  "description": "Build tools for Impressions Roulette (logo sets used by logos.js)",
+  "dependencies": {
+    "@iconify-json/logos": "^1.2.0",
+    "simple-icons": "^16.0.0"
+  }
+}
