@@ -145,10 +145,10 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-
     <video id="resultVideo" playsinline controls loop></video>
     <div class="result-actions">
       <button class="big-btn teal" id="shareBtn">Share</button>
-      <button class="big-btn ghost" id="saveBtn">Save</button>
-      <button class="big-btn ghost" id="againBtn">Record again</button>
+      <button class="big-btn ghost" id="againBtn">Again</button>
+      <button class="big-btn ghost" id="closeBtn">Close</button>
     </div>
-    <p class="hint">Share opens your phone's share sheet: pick TikTok or Instagram, or Save Video to keep it in Photos. Turn on auto-captions when you post.</p>
+    <p class="hint">Share opens your phone's share sheet: pick TikTok or Instagram, or Save Video to keep it in Photos. Again records a new take with the same voice and company.</p>
   </div>
 </div>
 
@@ -789,13 +789,14 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-
     await wait(Number(ui.spinAt.value) * 1000 || 300);
     if (recorder) spinOnce();
   }
-  let wakeLock = null, spinning = false;
+  let wakeLock = null, spinning = false, retake = null;
   async function spinOnce() {
     if (spinning) return;
     spinning = true;
     const { eligible } = parsePeople(), cos = companyPool();
     const T = Number(ui.speed.value) || 1000;
-    const person = chooseName(eligible), co = chooseCo(cos);
+    const take = retake; retake = null;
+    const person = take ? take.person : chooseName(eligible), co = take ? take.co : chooseCo(cos);
     getImg(photoSrc(person.name)); getImg(logoSrc(co));
     S.spinning = true; S.active = 0; setMsg('resolving voice…');
     await spinReel(0, eligible, person, T * 0.42);
@@ -807,11 +808,12 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-
     ding(1175);
     S.spinning = false; S.active = -1;
     await wait(Math.max(40, T * 0.04));
-    const num = Number(ui.ticketNo.value) || 1, id = 'PITCH-' + num;
+    const num = take ? 0 : (Number(ui.ticketNo.value) || 1), id = take ? take.id : 'PITCH-' + num;
     setMsg('✓ ' + id + ' assigned to ' + person.name, true);
     S.reveal = { t0: performance.now(), name: person.name, co, id };
     chime(); startConfetti();
-    ui.ticketNo.value = String(num + 1); ui.rigName.value = ''; ui.rigCo.value = '';
+    if (!take) ui.ticketNo.value = String(num + 1);
+    ui.rigName.value = ''; ui.rigCo.value = '';
     lastPick = { person, co, id };
     persist();
     spinning = false;
@@ -883,8 +885,9 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-
   $('#settingsSheet').addEventListener('click', (e) => { if (e.target.id === 'settingsSheet') closeSettings(); });
   $('#muteBtn').addEventListener('click', () => { muted = !muted; updateMuteBtn(); persist(); });
   $('#shareBtn').addEventListener('click', shareClip);
-  $('#saveBtn').addEventListener('click', saveClip);
-  $('#againBtn').addEventListener('click', () => { $('#resultSheet').hidden = true; $('#resultVideo').pause(); S.reveal = null; S.photo = null; resetReel(0); resetReel(1); setMsg('ready · tap record'); });
+  function closeResult() { $('#resultSheet').hidden = true; $('#resultVideo').pause(); S.reveal = null; S.photo = null; S.confetti = null; resetReel(0); resetReel(1); setMsg('ready · tap record'); }
+  $('#closeBtn').addEventListener('click', closeResult);
+  $('#againBtn').addEventListener('click', () => { const pick = lastPick; closeResult(); retake = pick; startRecording(); });
   ['headline', 'handle', 'spinAt', 'speed', 'mirror', 'noRepeat'].forEach(k => ui[k].addEventListener('change', persist));
   ui.ticketNo.addEventListener('input', () => { ui.ticketNo.value = ui.ticketNo.value.replace(/\D/g, ''); persist(); });
   ui.sync.addEventListener('input', () => { ui.sync.value = ui.sync.value.replace(/[^\d-]/g, ''); persist(); });
