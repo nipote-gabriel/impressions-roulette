@@ -739,14 +739,35 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-
       err.textContent = e && e.name === 'NotAllowedError'
         ? 'Camera or microphone access was blocked. In Settings > Safari > Camera and Microphone, choose Ask or Allow, then try again.'
         : 'Could not start the camera. Close other apps using it and try again.';
-      err.hidden = false; return;
+      err.hidden = false; $('#camBtn').textContent = 'Turn on camera'; $('#gate').hidden = false; return;
     }
+    if (document.hidden) { stopCamera(); return; }
     cam.srcObject = camStream;
     try { await cam.play(); } catch {}
     const c = audio();
     try { await c?.resume(); } catch {}
     if (c) { try { micSource = c.createMediaStreamSource(new MediaStream(camStream.getAudioTracks())); } catch { micSource = null; } }
+    cameraWanted = true;
     $('#gate').hidden = true;
+  }
+  // Release the camera and microphone completely, so iOS turns off its camera indicator.
+  function stopCamera() {
+    if (camStream) camStream.getTracks().forEach(t => t.stop());
+    camStream = null;
+    cam.srcObject = null;
+    try { micSource?.disconnect(); } catch {}
+    micSource = null;
+  }
+  let cameraWanted = false, camStarting = null;
+  function onHide() {
+    if (recorder) stopRecording();
+    stopCamera();
+    try { actx?.suspend(); } catch {}
+  }
+  async function onShow() {
+    try { await actx?.resume(); } catch {}
+    if (!cameraWanted || camStream || camStarting) return;
+    camStarting = startCamera().finally(() => { camStarting = null; });
   }
 
   const MIME = ['video/mp4;codecs=avc1.42E01E,mp4a.40.2', 'video/mp4;codecs=avc1,mp4a.40.2', 'video/mp4;codecs=avc1,opus', 'video/mp4', 'video/webm;codecs=vp9,opus', 'video/webm;codecs=vp8,opus', 'video/webm'];
@@ -892,7 +913,9 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-
   ui.ticketNo.addEventListener('input', () => { ui.ticketNo.value = ui.ticketNo.value.replace(/\D/g, ''); persist(); });
   ui.sync.addEventListener('input', () => { ui.sync.value = ui.sync.value.replace(/[^\d-]/g, ''); persist(); });
   ui.names.addEventListener('change', () => { usedNames.clear(); persist(); renderSettings(); });
-  document.addEventListener('visibilitychange', () => { if (document.hidden && recorder) stopRecording(); });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) onHide(); else onShow(); });
+  window.addEventListener('pagehide', onHide);
+  window.addEventListener('pageshow', (e) => { if (e.persisted) onShow(); });
 
   // ---------- boot ----------
   updateMuteBtn();
