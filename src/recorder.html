@@ -3,33 +3,38 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
-<title>Impression Cam</title>
+<title>Impressions Roulette</title>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Impression Cam">
-<meta name="theme-color" content="#0b0e1b">
+<meta name="apple-mobile-web-app-title" content="Impressions">
+<meta name="theme-color" content="#1d34e0">
 <link rel="apple-touch-icon" href="/*__ICON__*/">
 <link rel="icon" href="/*__ICON__*/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:ital,wght@0,400;0,600;0,700;1,400&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;700;800&display=swap">
 <style>
-/* Layout: one full-screen 9:16 canvas (roulette in the top half, front camera in the bottom half) with camera-app controls floating below it; settings and the finished clip open as bottom sheets. */
+/* Layout: one full-screen 9:16 canvas: a game-show roulette (two slot reels) in the top half, the hook slab across the middle seam, the front camera in the bottom half. Camera-app controls float below; settings and the finished clip open as bottom sheets. */
 :root {
-  --page: #0b0e1b; --win: #12162b; --chrome: #191e3a; --code: #0d1124; --line: #2a3158;
-  --text: #e7eaf6; --muted: #8d95bb; --blue: #5b8cff; --teal: #6ee7d2; --amber: #ffb86b; --pink: #ff6b8a; --rec: #ff3b4e;
-  --f-display: "Space Grotesk", Inter, system-ui, sans-serif;
-  --f-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
-  --f-body: Inter, system-ui, -apple-system, sans-serif;
+  --blue: #1d34e0;
+  --blue-2: #2a44ff;
+  --yellow: #ffd23f;
+  --pink: #ff4d8d;
+  --ink: #10112a;
+  --paper: #ffffff;
+  --soft: #c9cff7;
+  --sheet: #151a4d;
+  --f-display: "Anton", "Impact", "Arial Narrow", sans-serif;
+  --f-body: "Archivo", "Helvetica Neue", Arial, sans-serif;
   color-scheme: dark;
 }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 [hidden] { display: none !important; }
-html, body { margin: 0; height: 100%; background: #000; color: var(--text); font: 15px/1.5 var(--f-body); overscroll-behavior: none; }
+html, body { margin: 0; height: 100%; background: #000; color: var(--paper); font: 16px/1.45 var(--f-body); overscroll-behavior: none; }
 body { position: fixed; inset: 0; overflow: hidden; }
 .stage { position: absolute; inset: 0; display: grid; place-items: center; padding-top: env(safe-area-inset-top, 0px); padding-bottom: calc(118px + env(safe-area-inset-bottom, 0px)); }
-#out { display: block; height: 100%; max-width: 100%; aspect-ratio: 9 / 16; width: auto; border-radius: 14px; background: var(--page); }
+#out { display: block; height: 100%; max-width: 100%; aspect-ratio: 9 / 16; width: auto; border-radius: 14px; background: var(--blue); }
 @media (max-aspect-ratio: 9/16) { #out { width: 100%; height: auto; } }
 #cam { position: fixed; left: 0; top: 0; width: 2px; height: 2px; opacity: 0.01; pointer-events: none; }
 
@@ -41,77 +46,74 @@ body { position: fixed; inset: 0; overflow: hidden; }
 .side { display: flex; gap: 10px; }
 .side.right { justify-content: flex-end; }
 .icon-btn {
-  width: 52px; height: 52px; border-radius: 50%; border: 1px solid var(--line); background: var(--win); color: var(--text);
+  width: 52px; height: 52px; border-radius: 50%; border: 0; background: #1b1e3d; color: var(--paper);
   display: grid; place-items: center; cursor: pointer;
 }
 .icon-btn svg { width: 24px; height: 24px; }
-.icon-btn[aria-pressed="true"] { color: var(--muted); }
 .rec-btn {
-  width: 84px; height: 84px; border-radius: 50%; border: 5px solid #fff; background: transparent; padding: 6px; cursor: pointer;
+  width: 84px; height: 84px; border-radius: 50%; border: 5px solid var(--paper); background: transparent; padding: 6px; cursor: pointer;
   display: grid; place-items: center;
 }
-.rec-btn i { display: block; width: 100%; height: 100%; border-radius: 50%; background: var(--rec); transition: border-radius 0.2s, transform 0.2s; }
+.rec-btn i { display: block; width: 100%; height: 100%; border-radius: 50%; background: var(--pink); transition: border-radius 0.2s, transform 0.2s; }
 .rec-btn.on i { border-radius: 10px; transform: scale(0.55); }
-.rec-btn:disabled { opacity: 0.5; }
-button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
 
 .timer {
   position: absolute; top: calc(14px + env(safe-area-inset-top, 0px)); left: 50%; transform: translateX(-50%);
   display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 99px;
-  background: rgba(0,0,0,0.6); font: 700 15px/1 var(--f-mono); font-variant-numeric: tabular-nums;
+  background: rgba(0,0,0,0.6); font: 800 16px/1 var(--f-body); font-variant-numeric: tabular-nums;
 }
-.timer::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--rec); animation: blink 1s steps(2) infinite; }
+.timer::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--pink); animation: blink 1s steps(2) infinite; }
 @keyframes blink { 50% { opacity: 0.2; } }
 
-.gate {
-  position: absolute; inset: 0; z-index: 5; display: grid; place-items: center; padding: 24px;
-  background: rgba(11,14,27,0.86);
-}
+.gate { position: absolute; inset: 0; z-index: 5; display: grid; place-items: center; padding: 24px; background: rgba(16,17,42,0.82); }
 .gate-card { max-width: 360px; text-align: center; display: flex; flex-direction: column; gap: 14px; align-items: center; }
-.gate h1 { margin: 0; font: 700 28px/1.1 var(--f-display); letter-spacing: -0.02em; text-wrap: balance; }
-.gate p { margin: 0; color: var(--muted); }
+.gate h1 { margin: 0; font: 400 46px/0.95 var(--f-display); text-transform: uppercase; letter-spacing: 0.01em; }
+.gate h1 span { display: inline-block; background: var(--yellow); color: var(--ink); padding: 4px 12px 2px; transform: rotate(-2deg); margin-top: 6px; }
+.gate p { margin: 0; color: var(--soft); }
 .big-btn {
-  font: 700 18px/1 var(--f-display); padding: 16px 22px; border-radius: 14px; border: 0; cursor: pointer;
-  background: var(--blue); color: #fff; width: 100%;
+  font: 400 22px/1 var(--f-display); text-transform: uppercase; letter-spacing: 0.04em;
+  padding: 17px 22px 15px; border-radius: 14px; border: 0; cursor: pointer; width: 100%;
+  background: var(--yellow); color: var(--ink); box-shadow: 0 5px 0 #b8901a;
 }
-.big-btn.teal { background: var(--teal); color: var(--page); }
-.big-btn.ghost { background: var(--win); color: var(--text); border: 1px solid var(--line); }
-.err { color: var(--amber); font-size: 14px; }
+.big-btn:active { transform: translateY(3px); box-shadow: 0 2px 0 #b8901a; }
+.big-btn.pink { background: var(--pink); color: var(--paper); box-shadow: 0 5px 0 #b0285a; }
+.big-btn.ghost { background: #252a66; color: var(--paper); box-shadow: 0 5px 0 #0c0f33; }
+.err { color: var(--yellow); font-size: 15px; }
 
 .sheet-wrap { position: absolute; inset: 0; z-index: 10; background: rgba(0,0,0,0.55); display: flex; align-items: flex-end; justify-content: center; }
 .sheet {
   width: 100%; max-width: 560px; max-height: 88%; overflow-y: auto; -webkit-overflow-scrolling: touch;
-  background: var(--win); border-radius: 22px 22px 0 0; border: 1px solid var(--line); border-bottom: 0;
+  background: var(--sheet); border-radius: 22px 22px 0 0;
   padding: 10px max(20px, env(safe-area-inset-left, 0px)) calc(24px + env(safe-area-inset-bottom, 0px)) max(20px, env(safe-area-inset-right, 0px));
   display: flex; flex-direction: column; gap: 16px;
 }
-.grab { width: 40px; height: 5px; border-radius: 3px; background: var(--line); margin: 0 auto 4px; }
+.grab { width: 40px; height: 5px; border-radius: 3px; background: #3a4190; margin: 0 auto 4px; }
 .sheet-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-.sheet h2 { margin: 0; font: 700 20px/1.2 var(--f-display); }
-.close { font: 600 15px var(--f-body); background: none; border: 0; color: var(--blue); cursor: pointer; padding: 8px; }
-.field { display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: var(--muted); min-width: 0; }
+.sheet h2 { margin: 0; font: 400 28px/1 var(--f-display); text-transform: uppercase; letter-spacing: 0.02em; }
+.close { font: 800 16px var(--f-body); background: none; border: 0; color: var(--yellow); cursor: pointer; padding: 8px; }
+.field { display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 700; color: var(--soft); min-width: 0; }
 .field input, .field textarea, .field select {
-  width: 100%; font: 400 16px/1.4 var(--f-body); color: var(--text); background: var(--code);
-  border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px;
+  width: 100%; font: 500 16px/1.4 var(--f-body); color: var(--paper); background: #0d1033;
+  border: 1px solid #3a4190; border-radius: 10px; padding: 10px 12px;
 }
-.field textarea { font: 13px/1.5 var(--f-mono); min-height: 160px; resize: vertical; }
+.field textarea { font-size: 14px; min-height: 160px; resize: vertical; }
 .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
-.chip { font: 600 13px/1 var(--f-body); padding: 9px 11px; border-radius: 99px; background: var(--code); color: var(--muted); border: 1px solid var(--line); cursor: pointer; }
-.chip[aria-pressed="true"] { background: #5b8cff26; color: var(--text); border-color: var(--blue); }
+.chip { font: 700 13px/1 var(--f-body); padding: 9px 11px; border-radius: 99px; background: #0d1033; color: var(--soft); border: 1px solid #3a4190; cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--yellow); color: var(--ink); border-color: var(--yellow); }
 .check { display: flex; gap: 10px; align-items: center; font-size: 15px; }
-.check input { width: 20px; height: 20px; accent-color: var(--blue); }
-.hint { margin: 0; font-size: 13px; color: var(--muted); }
-.label { font: 600 12px var(--f-mono); letter-spacing: 0.06em; color: var(--teal); }
+.check input { width: 20px; height: 20px; accent-color: var(--yellow); }
+.hint { margin: 0; font-size: 13px; color: var(--soft); }
+.hint b { color: var(--paper); }
 .result video { width: 100%; max-height: 52vh; border-radius: 12px; background: #000; object-fit: contain; }
-.result-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.result-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .result-actions .big-btn:first-child { grid-column: 1 / -1; }
 </style>
 </head>
 <body>
-<div class="stage"><canvas id="out" width="1080" height="1920" aria-label="Recording preview: roulette on top, your camera below"></canvas></div>
+<div class="stage"><canvas id="out" width="1080" height="1920" aria-label="Recording preview: roulette on top, the hook across the middle, your camera below"></canvas></div>
 <video id="cam" playsinline muted autoplay></video>
-<canvas id="cv" width="1080" height="640" hidden></canvas>
 <div class="timer" id="timer" hidden>0:00</div>
 
 <div class="controls">
@@ -130,8 +132,8 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-
 
 <div class="gate" id="gate">
   <div class="gate-card">
-    <h1>Impression Cam</h1>
-    <p>Hit record and the roulette picks who you are and what you're selling. Your camera fills the bottom half, and you get a clip ready to post.</p>
+    <h1>Impressions<br><span>Roulette</span></h1>
+    <p>Hit record and the wheels pick who you are and what you're selling. Your camera fills the bottom half, and you get a clip ready to post.</p>
     <button class="big-btn" id="camBtn">Turn on camera</button>
     <p class="err" id="gateErr" hidden></p>
     <p class="hint">Everything stays on your phone. Nothing is uploaded.</p>
@@ -144,11 +146,11 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-
     <div class="sheet-head"><h2 id="resultTitle">Your clip</h2><span class="hint" id="resultMeta"></span></div>
     <video id="resultVideo" playsinline controls loop></video>
     <div class="result-actions">
-      <button class="big-btn teal" id="shareBtn">Share</button>
+      <button class="big-btn pink" id="shareBtn">Share</button>
       <button class="big-btn ghost" id="againBtn">Again</button>
       <button class="big-btn ghost" id="closeBtn">Close</button>
     </div>
-    <p class="hint">Share opens your phone's share sheet: pick TikTok or Instagram, or Save Video to keep it in Photos. Again records a new take with the same voice and company.</p>
+    <p class="hint">Share opens your phone's share sheet: pick TikTok or Instagram, or Save Video. <b>Again</b> records a new take with the same voice and brand.</p>
   </div>
 </div>
 
@@ -156,25 +158,29 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
     <div class="grab"></div>
     <div class="sheet-head"><h2 id="settingsTitle">Settings</h2><button class="close" id="closeSettings">Done</button></div>
-    <label class="field">Headline
-      <input type="text" id="headline" maxlength="80">
+    <label class="field">Hook before the spin
+      <input type="text" id="hookIdle" maxlength="70">
     </label>
+    <label class="field">Hook after the spin
+      <input type="text" id="hookResult" maxlength="80">
+    </label>
+    <p class="hint">Use <b>{voice}</b>, <b>{brand}</b> and <b>{product}</b>, for example "If {voice} had to sell {brand}".</p>
     <div class="row2">
       <label class="field">Your handle<input type="text" id="handle" maxlength="40" autocapitalize="off" autocorrect="off"></label>
-      <label class="field">Next ticket #<input type="text" id="ticketNo" inputmode="numeric" maxlength="5"></label>
+      <label class="field">Next episode #<input type="text" id="ticketNo" inputmode="numeric" maxlength="5"></label>
     </div>
     <div class="row2">
       <label class="field">Pick a voice<select id="rigName"></select></label>
-      <label class="field">Pick a company<input type="text" id="rigCo" list="coList" placeholder="Random"></label>
+      <label class="field">Pick a brand<input type="text" id="rigCo" list="coList" placeholder="Random"></label>
     </div>
     <datalist id="coList"></datalist>
     <div class="row2">
-      <label class="field">Spin starts after<select id="spinAt"><option value="0.3">0.3 s</option><option value="1">1 s</option><option value="2">2 s</option><option value="3">3 s</option></select></label>
-      <label class="field">Spin length<select id="speed"><option value="1000">1 second</option><option value="2000">2 seconds</option><option value="4000">4 seconds</option></select></label>
+      <label class="field">Spin starts after<select id="spinAt"><option value="0.3">0.3 s</option><option value="1">1 s</option><option value="2">2 s</option></select></label>
+      <label class="field">Spin length<select id="speed"><option value="1000">1 second</option><option value="1600">1.6 seconds</option><option value="2500">2.5 seconds</option></select></label>
     </div>
     <label class="check"><input type="checkbox" id="mirror"> Mirror my camera (like a selfie)</label>
     <label class="check"><input type="checkbox" id="noRepeat"> No repeats until everyone has had a turn</label>
-    <div class="field"><span>Company categories</span><div class="chips" id="cats"></div></div>
+    <div class="field"><span>Brand categories</span><div class="chips" id="cats"></div></div>
     <label class="field">Impressions (Name | skill | priority)
       <textarea id="names" spellcheck="false"></textarea>
     </label>
@@ -191,113 +197,306 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-
 (() => {
   const $ = (s) => document.querySelector(s);
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  /*__CONSTS__*/
+  const C = { blue: '#1d34e0', blue2: '#2a44ff', yellow: '#ffd23f', pink: '#ff4d8d', ink: '#10112a', paper: '#ffffff', soft: '#c9cff7', grey: '#9aa0c8' };
+  const F = { display: 'Anton, Impact, "Arial Narrow", sans-serif', body: 'Archivo, "Helvetica Neue", Arial, sans-serif' };
+  const CATS = {
+    FOOD: 'Fast food', DRINK: 'Drinks', SNACK: 'Snacks', SHOP: 'Stores', STYLE: 'Fashion & beauty', CARS: 'Cars',
+    TECH: 'Tech & apps', MONEY: 'Money', TRAVEL: 'Travel', PLAY: 'Sports, TV & toys', HOME: 'Wellness & home',
+    FLOP: 'Scandals & flops', RETRO: 'Nostalgia'
+  };
 
   // ---------- settings ----------
-  const KEY = 'impression-cam-v1';
+  const KEY = 'impression-cam-v2';
   const load = (k) => { try { return JSON.parse(localStorage.getItem(k)) || null; } catch { return null; } };
   const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch { return false; } };
+  const old = load('impression-cam-v1') || {};
   const saved = load(KEY) || {};
   const uploads = { photos: {}, logos: {} };
   const isChromium = !!window.chrome && !/CriOS|EdgiOS|FxiOS/.test(navigator.userAgent);
   const ui = {
-    headline: $('#headline'), handle: $('#handle'), ticketNo: $('#ticketNo'), rigName: $('#rigName'), rigCo: $('#rigCo'),
-    spinAt: $('#spinAt'), speed: $('#speed'), mirror: $('#mirror'), noRepeat: $('#noRepeat'), names: $('#names'), sync: $('#sync'),
-    cats: $('#cats'), coList: $('#coList')
+    hookIdle: $('#hookIdle'), hookResult: $('#hookResult'), handle: $('#handle'), ticketNo: $('#ticketNo'),
+    rigName: $('#rigName'), rigCo: $('#rigCo'), spinAt: $('#spinAt'), speed: $('#speed'), mirror: $('#mirror'),
+    noRepeat: $('#noRepeat'), names: $('#names'), sync: $('#sync'), cats: $('#cats'), coList: $('#coList')
   };
-  ui.headline.value = saved.headline ?? 'If famous people had to work in tech sales';
-  ui.handle.value = saved.handle ?? '@yourhandle';
-  ui.ticketNo.value = String(saved.ticketNo ?? 142);
+  ui.hookIdle.value = saved.hookIdle ?? 'If famous people had to sell stuff';
+  ui.hookResult.value = saved.hookResult ?? 'If {voice} had to sell {brand}';
+  ui.handle.value = saved.handle ?? old.handle ?? '@yourhandle';
+  ui.ticketNo.value = String(saved.ticketNo ?? old.ticketNo ?? 1);
   ui.spinAt.value = String(saved.spinAt ?? '0.3');
   ui.speed.value = String(saved.speed ?? '1000');
-  ui.mirror.checked = saved.mirror ?? true;
-  ui.noRepeat.checked = saved.noRepeat ?? true;
-  ui.names.value = saved.names ?? DATA.peopleText;
-  ui.sync.value = String(saved.sync ?? (isChromium ? 65 : 0));
-  let muted = !!saved.muted;
+  ui.mirror.checked = saved.mirror ?? old.mirror ?? true;
+  ui.noRepeat.checked = saved.noRepeat ?? old.noRepeat ?? true;
+  ui.names.value = saved.names ?? old.names ?? DATA.peopleText;
+  ui.sync.value = String(saved.sync ?? old.sync ?? (isChromium ? 65 : 0));
+  let muted = !!(saved.muted ?? old.muted);
   const catOn = Object.assign(Object.fromEntries(Object.keys(CATS).map(k => [k, true])), saved.cats || {});
   const persist = () => save(KEY, {
-    headline: ui.headline.value, handle: ui.handle.value, ticketNo: Number(ui.ticketNo.value) || 1, spinAt: ui.spinAt.value,
-    speed: ui.speed.value, mirror: ui.mirror.checked, noRepeat: ui.noRepeat.checked, names: ui.names.value,
-    sync: Number(ui.sync.value) || 0, muted, cats: catOn
+    hookIdle: ui.hookIdle.value, hookResult: ui.hookResult.value, handle: ui.handle.value, ticketNo: Number(ui.ticketNo.value) || 1,
+    spinAt: ui.spinAt.value, speed: ui.speed.value, mirror: ui.mirror.checked, noRepeat: ui.noRepeat.checked,
+    names: ui.names.value, sync: Number(ui.sync.value) || 0, muted, cats: catOn
   });
-  // The shared roulette code reads these.
-  const el = {
-    names: ui.names, customCos: { value: '' }, footer: ui.handle, bg: { value: 'dark' },
-    rigName: ui.rigName, rigCo: ui.rigCo, noRepeat: ui.noRepeat, cv: $('#cv'), muteBtn: $('#muteBtn')
-  };
+  // The shared data, sound and picking code reads these.
+  const el = { names: ui.names, customCos: { value: '' }, rigName: ui.rigName, rigCo: ui.rigCo, noRepeat: ui.noRepeat, muteBtn: $('#muteBtn') };
 
   /*__CORE__*/
 
-  // ---------- recorder ----------
-  const out = $('#out'), og = out.getContext('2d');
-  const cam = $('#cam');
-  let camStream = null, micSource = null, recorder = null, recStart = 0, recBusy = false, headT0 = 0, lastClip = null;
-  const wait = (ms) => new Promise(r => setTimeout(r, ms));
-  const setMsg = (t, ok = false) => { S.msg = t; S.msgOk = ok; };
-  const HEAD_H = 320;
-
-  function drawHeadline(now) {
-    og.fillStyle = C.page; og.fillRect(0, 0, 1080, HEAD_H);
-    const text = ui.headline.value.trim();
-    if (!text) return;
-    const t = headT0 ? clamp01((now - headT0) / 320) : 1;
-    const sc = 0.6 + 0.4 * easeBack(t);
-    og.save();
-    og.globalAlpha = clamp01(t * 2);
-    og.translate(540, HEAD_H / 2 + 26); og.rotate(-0.02); og.scale(sc, sc);
-    let px = 70;
-    og.font = `700 ${px}px ${F.display}`;
-    const wrapLines = () => {
-      const words = text.split(/\s+/), lines = []; let cur = '';
-      for (const w of words) { const tt = cur ? cur + ' ' + w : w; if (og.measureText(tt).width <= 920 || !cur) cur = tt; else { lines.push(cur); cur = w; } }
-      if (cur) lines.push(cur); return lines;
-    };
-    let lines = wrapLines();
-    while (lines.length > 2 && px > 44) { px -= 4; og.font = `700 ${px}px ${F.display}`; lines = wrapLines(); }
-    const lh = px * 1.3, total = lines.length * lh;
-    og.textAlign = 'center'; og.textBaseline = 'middle';
-    lines.forEach((ln, i) => {
-      const y = -total / 2 + lh * i + lh / 2, w = og.measureText(ln).width + 44;
-      const last = i === lines.length - 1;
-      og.beginPath(); og.roundRect ? og.roundRect(-w / 2, y - lh / 2 + 4, w, lh - 8, 16) : og.rect(-w / 2, y - lh / 2 + 4, w, lh - 8);
-      og.fillStyle = last ? C.blue : '#ffffff'; og.fill();
-      og.fillStyle = last ? '#ffffff' : C.page; og.fillText(ln, 0, y + 3);
-    });
-    og.restore();
+  // ---------- drawing helpers ----------
+  const out = $('#out'), g = out.getContext('2d');
+  const pick = (arr) => arr[Math.floor(Math.random() * arr.length)];
+  const clamp01 = (t) => Math.max(0, Math.min(1, t));
+  const easeOut = (t) => 1 - Math.pow(1 - t, 4);
+  const easeBack = (t) => { const c1 = 1.7, c3 = c1 + 1; return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2); };
+  function rr(x, y, w, h, r) {
+    g.beginPath();
+    if (g.roundRect) g.roundRect(x, y, w, h, r);
+    else { g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); }
   }
-  function drawCamera() {
-    const y0 = 960, h = 960;
-    og.fillStyle = '#000000'; og.fillRect(0, y0, 1080, h);
-    if (cam.readyState >= 2 && cam.videoWidth) {
-      const r = Math.max(1080 / cam.videoWidth, h / cam.videoHeight);
-      const w = cam.videoWidth * r, vh = cam.videoHeight * r;
-      og.save();
-      og.beginPath(); og.rect(0, y0, 1080, h); og.clip();
-      if (ui.mirror.checked) { og.translate(1080, 0); og.scale(-1, 1); }
-      og.drawImage(cam, (1080 - w) / 2, y0 + (h - vh) / 2, w, vh);
-      og.restore();
+  const font = (w, px, fam) => { g.font = `${w} ${px}px ${fam}`; };
+  function fitPx(text, w, fam, maxPx, minPx, maxW) {
+    font(w, maxPx, fam); const tw = g.measureText(text).width;
+    return tw <= maxW ? maxPx : Math.max(minPx, Math.floor(maxPx * maxW / tw));
+  }
+  function ellipsize(text, maxW) {
+    if (g.measureText(text).width <= maxW) return text;
+    let t = text; while (t.length > 1 && g.measureText(t + '…').width > maxW) t = t.slice(0, -1);
+    return t + '…';
+  }
+  const upper = (s) => s.toLocaleUpperCase('en-US');
+
+  // Halftone dots for the top half, drawn once.
+  const dots = document.createElement('canvas'); dots.width = 1080; dots.height = 960;
+  (() => {
+    const d = dots.getContext('2d');
+    d.fillStyle = C.blue; d.fillRect(0, 0, 1080, 960);
+    for (let y = 0; y < 960; y += 28) for (let x = (y / 28) % 2 ? 14 : 0; x < 1080; x += 28) {
+      const r = 1.2 + 4.2 * Math.pow(y / 960, 1.6);
+      d.beginPath(); d.arc(x, y, r, 0, Math.PI * 2); d.fillStyle = C.blue2; d.fill();
+    }
+  })();
+
+  function drawPhoto(name, cx, cy, r) {
+    const im = getImg(photoSrc(name));
+    g.save();
+    g.beginPath(); g.arc(cx, cy, r + 6, 0, Math.PI * 2); g.fillStyle = C.ink; g.fill();
+    g.beginPath(); g.arc(cx, cy, r, 0, Math.PI * 2); g.clip();
+    if (im) g.drawImage(im, cx - r, cy - r, r * 2, r * 2);
+    else {
+      g.fillStyle = C.pink; g.fillRect(cx - r, cy - r, r * 2, r * 2);
+      g.fillStyle = C.paper; font(400, Math.round(r * 0.9), F.display); g.textAlign = 'center'; g.textBaseline = 'middle';
+      g.fillText(initials(name), cx, cy + 3); g.textAlign = 'left';
+    }
+    g.restore();
+  }
+  function drawLogo(co, x, y, s) {
+    const im = getImg(logoSrc(co));
+    rr(x - 5, y - 5, s + 10, s + 10, s * 0.26); g.fillStyle = C.ink; g.fill();
+    rr(x, y, s, s, s * 0.22);
+    if (im) {
+      g.fillStyle = C.paper; g.fill();
+      const pad = s * 0.14, box = s - pad * 2, k = Math.min(box / im.naturalWidth, box / im.naturalHeight);
+      const w = im.naturalWidth * k, h = im.naturalHeight * k;
+      g.drawImage(im, x + (s - w) / 2, y + (s - h) / 2, w, h);
     } else {
-      og.fillStyle = C.muted; og.font = `400 34px ${F.mono}`; og.textAlign = 'center'; og.textBaseline = 'middle';
-      og.fillText('camera is off', 540, y0 + h / 2); og.textAlign = 'left';
+      g.fillStyle = co.col || tileColor(co.n); g.fill();
+      g.fillStyle = C.paper; font(400, Math.round(s * 0.56), F.display); g.textAlign = 'center'; g.textBaseline = 'middle';
+      g.fillText(upper(co.n.replace(/^the\s+/i, '').trim()[0] || '?'), x + s / 2, y + s / 2 + 4); g.textAlign = 'left';
     }
   }
+  function drawLabel(text, x, y, bg, fg) {
+    font(400, 34, F.display);
+    const w = g.measureText(text).width + 36;
+    g.save(); g.translate(x, y); g.rotate(-0.03);
+    rr(0, 0, w, 52, 10); g.fillStyle = bg; g.fill();
+    g.fillStyle = fg; g.textBaseline = 'middle'; g.fillText(text, 18, 28);
+    g.restore();
+    return w;
+  }
+
+  // ---------- reels ----------
+  const IH = 168;                       // row height inside a reel window
+  const REELS = [{ y: 244, h: 232 }, { y: 562, h: 232 }];
+  const RX = 60, RW = 960;
+  const PLACE = { placeholder: true };
+  const S = {
+    reels: [
+      { items: [PLACE, PLACE, PLACE], pos: 1, anim: null, land: 0 },
+      { items: [PLACE, PLACE, PLACE], pos: 1, anim: null, land: 0 }
+    ],
+    voice: null, brand: null, hookT0: 0, hookResult: false, confetti: null, spinning: false
+  };
+  function resetReels() {
+    S.reels.forEach(r => { r.items = [PLACE, PLACE, PLACE]; r.pos = 1; r.anim = null; r.land = 0; });
+    S.voice = null; S.brand = null; S.hookResult = false; S.hookT0 = 0; S.confetti = null; S.spinning = false;
+  }
+  function reelPos(r, now) {
+    const a = r.anim; if (!a) return r.pos;
+    const t = clamp01((now - a.t0) / a.dur), p = a.start + (a.end - a.start) * easeOut(t), idx = Math.round(p);
+    if (idx !== a.last) { a.last = idx; tick(); }
+    if (t >= 1) { r.pos = a.end; r.anim = null; r.land = now; a.resolve(); }
+    return p;
+  }
+  function spinReel(i, pool, target, dur) {
+    const r = S.reels[i], cur = r.items[Math.round(r.pos)] ?? PLACE;
+    const arr = [pick(pool), cur];
+    for (let k = 0, n = Math.max(8, Math.round(dur / 45)); k < n; k++) arr.push(pick(pool));
+    arr.push(target, pick(pool), pick(pool));
+    r.items = arr; r.pos = 1; r.land = 0;
+    return new Promise(res => { r.anim = { start: 1, end: arr.length - 3, t0: performance.now(), dur, last: 1, resolve: res }; });
+  }
+  function drawItem(i, it, cy) {
+    const x = RX;
+    if (it === PLACE) {
+      font(400, 92, F.display); g.fillStyle = '#d6d9ef'; g.textBaseline = 'middle'; g.textAlign = 'center';
+      g.fillText('? ? ?', x + RW / 2, cy + 4); g.textAlign = 'left'; return;
+    }
+    if (i === 0) {
+      drawPhoto(it.name, x + 110, cy, 66);
+      const maxW = RW - 230 - 40, px = fitPx(upper(it.name), 400, F.display, 92, 46, maxW);
+      font(400, px, F.display); g.fillStyle = C.ink; g.textBaseline = 'middle';
+      g.fillText(ellipsize(upper(it.name), maxW), x + 210, cy + 5);
+    } else {
+      drawLogo(it, x + 44, cy - 64, 128);
+      const tx = x + 210, maxW = RW - 210 - 40;
+      const px = fitPx(upper(it.n), 400, F.display, it.p ? 80 : 92, 44, maxW);
+      font(400, px, F.display); g.fillStyle = C.ink; g.textBaseline = 'middle';
+      if (it.p && it.p !== it.n) {
+        g.fillText(ellipsize(upper(it.n), maxW), tx, cy - 20);
+        font(800, 32, F.body); g.fillStyle = C.pink; g.fillText(ellipsize(it.p, maxW), tx, cy + 44);
+      } else g.fillText(ellipsize(upper(it.n), maxW), tx, cy + 5);
+    }
+  }
+  function drawReel(i, now) {
+    const r = S.reels[i], { y, h } = REELS[i], p = reelPos(r, now);
+    let bump = 0;
+    if (r.land) { const t = clamp01((now - r.land) / 300); bump = 14 * (1 - easeOut(t)) * Math.cos(t * Math.PI * 1.5); }
+    const landed = !r.anim && r.items[Math.round(r.pos)] !== PLACE && r.land;
+    g.save(); g.translate(0, bump);
+    rr(RX + 10, y + 12, RW, h, 30); g.fillStyle = C.ink; g.fill();                       // sticker shadow
+    rr(RX, y, RW, h, 30); g.fillStyle = C.paper; g.fill();
+    g.save(); rr(RX, y, RW, h, 30); g.clip();
+    const cy0 = y + h / 2;
+    const settle = !r.anim && r.land ? clamp01((now - r.land) / 220) : 0;
+    for (let k = Math.floor(p) - 1; k <= Math.ceil(p) + 1; k++) {
+      const it = r.items[k]; if (it === undefined) continue;
+      const center = Math.abs(k - p) < 0.5;
+      g.globalAlpha = center ? 1 : 1 - settle;
+      drawItem(i, it, cy0 + (k - p) * IH);
+    }
+    g.globalAlpha = 1;
+    const fade = (y0, y1, a0, a1) => { const gr = g.createLinearGradient(0, y0, 0, y1); gr.addColorStop(0, `rgba(255,255,255,${a0})`); gr.addColorStop(1, `rgba(255,255,255,${a1})`); g.fillStyle = gr; g.fillRect(RX, y0, RW, y1 - y0); };
+    fade(y, y + 46, 0.95, 0); fade(y + h - 46, y + h, 0, 0.95);
+    if (r.land) { const t = clamp01((now - r.land) / 260); if (t < 1) { g.fillStyle = `rgba(255,210,63,${0.7 * (1 - t)})`; g.fillRect(RX, y, RW, h); } }
+    g.restore();
+    rr(RX, y, RW, h, 30); g.lineWidth = 7; g.strokeStyle = landed ? C.yellow : C.ink; g.stroke();
+    g.restore();
+  }
+
+  // ---------- hook ----------
+  function hookText() {
+    if (S.hookResult && S.voice && S.brand) {
+      return (ui.hookResult.value || 'If {voice} had to sell {brand}')
+        .replace(/\{voice\}/gi, S.voice.name).replace(/\{brand\}/gi, S.brand.n).replace(/\{product\}/gi, S.brand.p || S.brand.n);
+    }
+    return ui.hookIdle.value;
+  }
+  function drawHook(now) {
+    const text = upper(hookText().trim());
+    if (!text) return;
+    const t = S.hookT0 ? clamp01((now - S.hookT0) / 340) : 1;
+    const sc = 0.7 + 0.3 * easeBack(t);
+    const CX = 510, CY = 985, MAXW = 840;
+    const lay = (px) => {
+      font(400, px, F.display);
+      const words = text.split(/\s+/), lines = []; let cur = '';
+      for (const w of words) { const tt = cur ? cur + ' ' + w : w; if (g.measureText(tt).width <= MAXW - 44 || !cur) cur = tt; else { lines.push(cur); cur = w; } }
+      if (cur) lines.push(cur); return lines;
+    };
+    let px = 84, lines = lay(px);
+    while ((lines.length > 2 || lines.some(l => g.measureText(l).width > MAXW - 44)) && px > 60) { px -= 4; lines = lay(px); }
+    while (lines.length > 3 && px > 44) { px -= 4; lines = lay(px); }
+    const lh = px * 1.12, total = lines.length * lh;
+    g.save(); g.translate(CX, CY); g.rotate(-0.025); g.scale(sc, sc);
+    g.textAlign = 'center'; g.textBaseline = 'middle';
+    lines.forEach((ln, i) => {
+      font(400, px, F.display);
+      const w = g.measureText(ln).width + 44, y = -total / 2 + lh * i;
+      rr(-w / 2 + 8, y + 10, w, lh + 2, 12); g.fillStyle = C.ink; g.fill();
+      rr(-w / 2, y, w, lh + 2, 12); g.fillStyle = C.yellow; g.fill();
+      g.fillStyle = C.ink; g.fillText(ln, 0, y + lh / 2 + px * 0.06);
+    });
+    g.restore();
+    g.textAlign = 'left';
+  }
+
+  // ---------- confetti ----------
+  function startConfetti() {
+    if (reduceMotion) return;
+    const colors = [C.yellow, C.pink, C.paper, '#7ee0ff'];
+    S.confetti = { t0: performance.now(), parts: Array.from({ length: 170 }, () => ({
+      x: 120 + Math.random() * 840, y: 560, vx: (Math.random() - 0.5) * 30, vy: -(Math.random() * 26 + 10),
+      s: Math.random() * 14 + 10, r: Math.random() * 6, vr: (Math.random() - 0.5) * 0.4, c: pick(colors)
+    })) };
+  }
+  function drawConfetti(now) {
+    const cf = S.confetti; if (!cf) return;
+    if (now - cf.t0 > 3200) { S.confetti = null; return; }
+    for (const p of cf.parts) {
+      p.vy += 0.9; p.vx *= 0.99; p.x += p.vx; p.y += p.vy; p.r += p.vr;
+      g.save(); g.translate(p.x, p.y); g.rotate(p.r); g.fillStyle = p.c; g.fillRect(-p.s / 2, -p.s / 4, p.s, p.s / 2); g.restore();
+    }
+  }
+
+  // ---------- frame ----------
+  const cam = $('#cam');
+  function drawCamera() {
+    const y0 = 960, h = 960;
+    g.fillStyle = '#000000'; g.fillRect(0, y0, 1080, h);
+    if (cam.readyState >= 2 && cam.videoWidth) {
+      const k = Math.max(1080 / cam.videoWidth, h / cam.videoHeight);
+      const w = cam.videoWidth * k, vh = cam.videoHeight * k;
+      g.save(); g.beginPath(); g.rect(0, y0, 1080, h); g.clip();
+      if (ui.mirror.checked) { g.translate(1080, 0); g.scale(-1, 1); }
+      // Bias the crop upward so your face sits high in the frame, clear of the app's caption text.
+      g.drawImage(cam, (1080 - w) / 2, y0 + (h - vh) * 0.3, w, vh);
+      g.restore();
+    } else {
+      g.fillStyle = C.grey; font(700, 36, F.body); g.textAlign = 'center'; g.textBaseline = 'middle';
+      g.fillText('camera is off', 540, y0 + h / 2 + 120); g.textAlign = 'left';
+    }
+  }
+  function drawTop(now) {
+    g.drawImage(dots, 0, 0);
+    // Row 1: label + photo credit (shown once the voice is picked)
+    drawLabel('THE VOICE', RX, 174, C.yellow, C.ink);
+    if (S.voice) {
+      const credit = creditFor(S.voice.name);
+      if (credit) { font(700, 22, F.body); g.fillStyle = 'rgba(255,255,255,0.8)'; g.textAlign = 'right'; g.textBaseline = 'middle'; g.fillText(ellipsize(credit, 600), RX + RW, 202); g.textAlign = 'left'; }
+    }
+    drawReel(0, now);
+    // Row 2: label + handle and episode
+    drawLabel('IS SELLING', RX, 492, C.pink, C.paper);
+    const tag = [ui.handle.value.trim(), 'EP. ' + (S.ep || ui.ticketNo.value)].filter(Boolean).join('  ·  ');
+    font(800, 26, F.body); g.fillStyle = C.paper; g.textAlign = 'right'; g.textBaseline = 'middle'; g.fillText(ellipsize(tag, 560), RX + RW, 520); g.textAlign = 'left';
+    drawReel(1, now);
+  }
+  let recTrackRef = null;
   function frame(now) {
-    draw(now);
-    drawHeadline(now);
-    og.drawImage(cv, 0, 0, 1080, 640, 0, HEAD_H, 1080, 640);
+    drawTop(now);
     drawCamera();
+    drawHook(now);
+    drawConfetti(now);
     if (recTrack && recTrack.requestFrame) recTrack.requestFrame();
     if (recorder) $('#timer').textContent = fmt((performance.now() - recStart) / 1000);
     requestAnimationFrame(frame);
   }
   const fmt = (s) => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
 
+  // ---------- camera ----------
+  let camStream = null, micSource = null, recorder = null, recStart = 0, recBusy = false, lastClip = null;
+  const wait = (ms) => new Promise(r => setTimeout(r, ms));
   async function startCamera() {
     const err = $('#gateErr'); err.hidden = true;
-    if (!navigator.mediaDevices?.getUserMedia) {
-      err.textContent = 'This browser cannot use the camera here. Open this page in Safari over https.'; err.hidden = false; return;
-    }
+    if (!navigator.mediaDevices?.getUserMedia) { err.textContent = 'This browser cannot use the camera here. Open this page in Safari.'; err.hidden = false; return; }
     try {
       camStream = await navigator.mediaDevices.getUserMedia({
         video: { facingMode: 'user', width: { ideal: 1920 }, height: { ideal: 1080 } },
@@ -305,7 +504,7 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-
       });
     } catch (e) {
       err.textContent = e && e.name === 'NotAllowedError'
-        ? 'Camera or microphone access was blocked. In Settings > Safari > Camera and Microphone, choose Ask or Allow, then try again.'
+        ? 'Camera or microphone access was blocked. In Settings > Apps > Safari > Camera and Microphone, choose Ask or Allow, then try again.'
         : 'Could not start the camera. Close other apps using it and try again.';
       err.hidden = false; $('#camBtn').textContent = 'Turn on camera'; $('#gate').hidden = false; return;
     }
@@ -321,25 +520,21 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-
   // Release the camera and microphone completely, so iOS turns off its camera indicator.
   function stopCamera() {
     if (camStream) camStream.getTracks().forEach(t => t.stop());
-    camStream = null;
-    cam.srcObject = null;
+    camStream = null; cam.srcObject = null;
     try { micSource?.disconnect(); } catch {}
     micSource = null;
   }
   let cameraWanted = false, camStarting = null;
-  function onHide() {
-    if (recorder) stopRecording();
-    stopCamera();
-    try { actx?.suspend(); } catch {}
-  }
+  function onHide() { if (recorder) stopRecording(); stopCamera(); try { actx?.suspend(); } catch {} }
   async function onShow() {
     try { await actx?.resume(); } catch {}
     if (!cameraWanted || camStream || camStarting) return;
     camStarting = startCamera().finally(() => { camStarting = null; });
   }
 
+  // ---------- recording ----------
   const MIME = ['video/mp4;codecs=avc1.42E01E,mp4a.40.2', 'video/mp4;codecs=avc1,mp4a.40.2', 'video/mp4;codecs=avc1,opus', 'video/mp4', 'video/webm;codecs=vp9,opus', 'video/webm;codecs=vp8,opus', 'video/webm'];
-
+  let wakeLock = null, retake = null, lastPick = null;
   async function startRecording() {
     if (recBusy || recorder) return;
     if (!camStream) { $('#gate').hidden = false; return; }
@@ -359,59 +554,48 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-
       if (micSource) micSource.connect(recDelay);
       recDelay.connect(recDest);
       recDest.stream.getAudioTracks().forEach(t => stream.addTrack(t));
-    } else {
-      camStream.getAudioTracks().forEach(t => stream.addTrack(t));
-    }
+    } else camStream.getAudioTracks().forEach(t => stream.addTrack(t));
     try { recorder = new MediaRecorder(stream, mime ? { mimeType: mime, videoBitsPerSecond: 10000000 } : { videoBitsPerSecond: 10000000 }); }
     catch { recBusy = false; alertMsg('Recording is not supported in this browser.'); return; }
     const chunks = [];
     recorder.ondataavailable = (e) => { if (e.data && e.data.size) chunks.push(e.data); };
     recorder.onstop = () => finish(chunks, recorder.mimeType || mime, stream);
-    S.reveal = null; S.photo = null; S.confetti = null; resetReel(0); resetReel(1); setMsg('ready');
+    resetReels(); S.ep = null;
     if (perFrame) recTrack = stream.getVideoTracks()[0];
     try { wakeLock = await navigator.wakeLock?.request('screen'); } catch {}
     recorder.start(500);
-    recStart = performance.now(); headT0 = recStart;
+    recStart = performance.now();
     $('#recBtn').classList.add('on'); $('#recBtn').setAttribute('aria-label', 'Stop recording');
     $('#timer').hidden = false; $('#timer').textContent = '0:00';
     recBusy = false;
     await wait(Number(ui.spinAt.value) * 1000 || 300);
     if (recorder) spinOnce();
   }
-  let wakeLock = null, spinning = false, retake = null;
   async function spinOnce() {
-    if (spinning) return;
-    spinning = true;
+    if (S.spinning) return;
+    S.spinning = true;
     const { eligible } = parsePeople(), cos = companyPool();
     const T = Number(ui.speed.value) || 1000;
     const take = retake; retake = null;
     const person = take ? take.person : chooseName(eligible), co = take ? take.co : chooseCo(cos);
     getImg(photoSrc(person.name)); getImg(logoSrc(co));
-    S.spinning = true; S.active = 0; setMsg('resolving voice…');
     await spinReel(0, eligible, person, T * 0.42);
-    ding(880);
-    S.photo = { name: person.name, t0: performance.now() }; pop();
+    S.voice = person; ding(880); pop();
     await wait(T * 0.12);
-    S.active = 1; setMsg('resolving product…');
     await spinReel(1, cos, co, T * 0.42);
-    ding(1175);
-    S.spinning = false; S.active = -1;
+    S.brand = co; ding(1175);
     await wait(Math.max(40, T * 0.04));
-    const num = take ? 0 : (Number(ui.ticketNo.value) || 1), id = take ? take.id : 'PITCH-' + num;
-    setMsg('✓ ' + id + ' assigned to ' + person.name, true);
-    S.reveal = { t0: performance.now(), name: person.name, co, id };
+    const ep = take ? take.ep : (Number(ui.ticketNo.value) || 1);
+    S.ep = ep;
+    S.hookResult = true; S.hookT0 = performance.now();
     chime(); startConfetti();
-    if (!take) ui.ticketNo.value = String(num + 1);
+    if (!take) ui.ticketNo.value = String(ep + 1);
     ui.rigName.value = ''; ui.rigCo.value = '';
-    lastPick = { person, co, id };
+    lastPick = { person, co, ep };
     persist();
-    spinning = false;
+    S.spinning = false;
   }
-  let lastPick = null;
-  function stopRecording() {
-    if (!recorder || recorder.state === 'inactive') return;
-    recorder.stop();
-  }
+  function stopRecording() { if (recorder && recorder.state !== 'inactive') recorder.stop(); }
   function finish(chunks, mime, stream) {
     recorder = null; recTrack = null;
     stream.getVideoTracks().forEach(t => t.stop());
@@ -421,10 +605,9 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-
     $('#recBtn').classList.remove('on'); $('#recBtn').setAttribute('aria-label', 'Start recording');
     $('#timer').hidden = true;
     if (!chunks.length) { alertMsg('The recording came out empty. Keep the app open while recording and try again.'); return; }
-    const type = (mime || 'video/mp4').split(';')[0];
-    const ext = type.includes('mp4') ? 'mp4' : 'webm';
+    const type = (mime || 'video/mp4').split(';')[0], ext = type.includes('mp4') ? 'mp4' : 'webm';
     const blob = new Blob(chunks, { type });
-    const name = (lastPick ? `${lastPick.id.toLowerCase()}-${slug(lastPick.person.name)}-${slug(lastPick.co.n)}` : 'impression') + '.' + ext;
+    const name = (lastPick ? `ep${lastPick.ep}-${slug(lastPick.person.name)}-${slug(lastPick.co.n)}` : 'impression') + '.' + ext;
     if (lastClip?.url) URL.revokeObjectURL(lastClip.url);
     lastClip = { blob, name, type, url: URL.createObjectURL(blob) };
     const v = $('#resultVideo'); v.src = lastClip.url;
@@ -433,24 +616,16 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-
     v.play().catch(() => {});
   }
   function alertMsg(t) { $('#gateErr').textContent = t; $('#gateErr').hidden = false; $('#gate').hidden = false; $('#camBtn').textContent = camStream ? 'Back to camera' : 'Turn on camera'; }
-
   async function shareClip() {
     if (!lastClip) return;
     const file = new File([lastClip.blob], lastClip.name, { type: lastClip.type });
-    if (navigator.canShare && navigator.canShare({ files: [file] })) {
-      try { await navigator.share({ files: [file], title: lastClip.name }); } catch {}
-    } else saveClip();
-  }
-  function saveClip() {
-    if (!lastClip) return;
-    const a = document.createElement('a'); a.href = lastClip.url; a.download = lastClip.name;
-    document.body.appendChild(a); a.click(); a.remove();
+    if (navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file], title: lastClip.name }); } catch {} }
+    else { const a = document.createElement('a'); a.href = lastClip.url; a.download = lastClip.name; document.body.appendChild(a); a.click(); a.remove(); }
   }
 
   // ---------- settings sheet ----------
   function renderSettings() {
-    const { eligible } = parsePeople();
-    const prev = ui.rigName.value;
+    const { eligible } = parsePeople(), prev = ui.rigName.value;
     ui.rigName.replaceChildren(new Option('Random', ''), ...[...eligible].sort((a, b) => a.name.localeCompare(b.name)).map(p => new Option(p.name, p.name)));
     ui.rigName.value = eligible.some(p => p.name === prev) ? prev : '';
     ui.coList.replaceChildren(...allCompanies().map(c => { const o = document.createElement('option'); o.value = c.n; return o; }));
@@ -464,7 +639,8 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-
   }
   function openSettings() { renderSettings(); $('#settingsSheet').hidden = false; }
   function closeSettings() { $('#settingsSheet').hidden = true; persist(); }
-  function updateMuteBtn() { const b = $('#muteBtn'); b.setAttribute('aria-pressed', String(muted)); $('#waves').style.display = muted ? 'none' : ''; }
+  function updateMuteBtn() { $('#muteBtn').setAttribute('aria-pressed', String(muted)); $('#waves').style.display = muted ? 'none' : ''; }
+  function closeResult() { $('#resultSheet').hidden = true; $('#resultVideo').pause(); resetReels(); S.ep = null; }
 
   // ---------- events ----------
   $('#camBtn').addEventListener('click', () => { if (camStream) { $('#gate').hidden = true; $('#gateErr').hidden = true; } else startCamera(); });
@@ -474,10 +650,9 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-
   $('#settingsSheet').addEventListener('click', (e) => { if (e.target.id === 'settingsSheet') closeSettings(); });
   $('#muteBtn').addEventListener('click', () => { muted = !muted; updateMuteBtn(); persist(); });
   $('#shareBtn').addEventListener('click', shareClip);
-  function closeResult() { $('#resultSheet').hidden = true; $('#resultVideo').pause(); S.reveal = null; S.photo = null; S.confetti = null; resetReel(0); resetReel(1); setMsg('ready · tap record'); }
   $('#closeBtn').addEventListener('click', closeResult);
-  $('#againBtn').addEventListener('click', () => { const pick = lastPick; closeResult(); retake = pick; startRecording(); });
-  ['headline', 'handle', 'spinAt', 'speed', 'mirror', 'noRepeat'].forEach(k => ui[k].addEventListener('change', persist));
+  $('#againBtn').addEventListener('click', () => { const p = lastPick; closeResult(); retake = p; startRecording(); });
+  ['hookIdle', 'hookResult', 'handle', 'spinAt', 'speed', 'mirror', 'noRepeat'].forEach(k => ui[k].addEventListener('change', persist));
   ui.ticketNo.addEventListener('input', () => { ui.ticketNo.value = ui.ticketNo.value.replace(/\D/g, ''); persist(); });
   ui.sync.addEventListener('input', () => { ui.sync.value = ui.sync.value.replace(/[^\d-]/g, ''); persist(); });
   ui.names.addEventListener('change', () => { usedNames.clear(); persist(); renderSettings(); });
@@ -487,7 +662,6 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-
 
   // ---------- boot ----------
   updateMuteBtn();
-  setMsg('ready · tap record');
   requestAnimationFrame(frame);
   Object.values(DATA.photos).forEach(src => getImg(src));
   Object.keys(DATA.logos).forEach(id => { const co = DATA.companies.find(c => c.id === id); if (co) getImg(logoSrc(co)); });

@@ -194,7 +194,7 @@ body.rec.idle canvas { cursor: none; }
   <aside class="panel">
     <div>
       <h1>Impression Roulette</h1>
-      <p class="lede">Spins a voice from your impressions list and one of 500 companies to pitch. Sized for the top third of a vertical video, and it can export the spin as a clip.</p>
+      <p class="lede">Spins a voice from your impressions list and one of 500 brands to pitch. Sized for the top third of a vertical video, and it can export the spin as a clip.</p>
     </div>
 
     <div class="actions">
@@ -369,9 +369,9 @@ body.rec.idle canvas { cursor: none; }
   };
   const F = { display: '"Space Grotesk", Inter, system-ui, sans-serif', mono: '"JetBrains Mono", ui-monospace, Menlo, monospace', body: 'Inter, system-ui, sans-serif' };
   const CATS = {
-    FLOP: 'Scandals & flops', DTC: 'Cult DTC brands', WELL: 'Wellness & biohacking', AI: 'AI hype', BIG: 'Big Tech',
-    CRYPTO: 'Crypto', DEF: 'Defense & surveillance', SAAS: 'Office life', APP: 'Apps & social', FIN: 'Money apps',
-    GIG: 'Gig economy', FOOD: 'Food & drink', MOB: 'Cars & travel', HW: 'Gadgets', GAME: 'Gaming & streaming', RETRO: 'Retro tech'
+    FOOD: 'Fast food & chains', DRINK: 'Drinks', SNACK: 'Snacks', SHOP: 'Stores', STYLE: 'Fashion & beauty',
+    CARS: 'Cars', TECH: 'Tech & apps', MONEY: 'Money & insurance', TRAVEL: 'Travel', PLAY: 'Sports, TV & toys',
+    HOME: 'Wellness & home', FLOP: 'Scandals & flops', RETRO: 'Nostalgia'
   };
 
   // ---------- storage ----------
@@ -407,10 +407,10 @@ body.rec.idle canvas { cursor: none; }
   if (saved.bg) el.bg.value = saved.bg;
   el.ticketNo.value = String(saved.ticketNo ?? 142);
   let muted = !!saved.muted;
-  const catOn = Object.assign(Object.fromEntries(Object.keys(CATS).map(k => [k, true])), saved.cats2 || {});
+  const catOn = Object.assign(Object.fromEntries(Object.keys(CATS).map(k => [k, true])), saved.cats3 || {});
   const persist = () => save(KEY, {
     names: el.names.value, customCos: el.customCos.value, footer: el.footer.value, noRepeat: el.noRepeat.checked,
-    speed2: el.speed.value, hold: el.hold.value, sync: Number(el.sync.value) || 0, blastText: el.blastText.value, spinAt: Number(el.spinAt.value) || 0, muted, layout: el.layout.value, bg: el.bg.value, ticketNo: Number(el.ticketNo.value) || 1, cats2: catOn
+    speed2: el.speed.value, hold: el.hold.value, sync: Number(el.sync.value) || 0, blastText: el.blastText.value, spinAt: Number(el.spinAt.value) || 0, muted, layout: el.layout.value, bg: el.bg.value, ticketNo: Number(el.ticketNo.value) || 1, cats3: catOn
   });
   const saveUploads = () => save(UP_KEY, uploads);
 

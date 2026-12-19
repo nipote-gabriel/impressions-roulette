@@ -6,6 +6,13 @@ seen = set(); dedup = []
 for c in cos:
     if c['id'] in seen: continue
     seen.add(c['id']); dedup.append(c)
+colors = {}
+for line in open('brand-colors.txt'):
+    if line.startswith('#') or '|' not in line: continue
+    n, hexv = line.rstrip('\n').rsplit('|', 1)
+    colors[n.strip()] = hexv.strip()
+for c in dedup:
+    if c['n'] in colors: c['col'] = colors[c['n']]
 logos = json.load(open('logos.json'))
 photos_meta = json.load(open('photos.json')) if os.path.exists('photos.json') else {}
 photos, credits = {}, []

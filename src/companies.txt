@@ -1,501 +1,501 @@
 # Name|Product|Category|Description
-Apple|Vision Pro|BIG|$3,500 face computer and the iPhone
-Microsoft|Copilot|BIG|Windows, Office, Azure and Xbox
-Google|Gemini|BIG|Search, Android, YouTube and ads
-Amazon|Prime|BIG|Everything store with two-day shipping
-Amazon Web Services|EC2|BIG|The cloud half the internet runs on
-Meta|Ray-Ban Meta glasses|BIG|Facebook, Instagram, WhatsApp and the metaverse
-Netflix|Premium plan|BIG|Streaming that ended password sharing
-Nvidia|H100 GPU|BIG|Sells the shovels in the AI gold rush
-Tesla|Cybertruck|BIG|Electric cars, robotaxis and robots
-Oracle|Cloud ERP|BIG|Databases and very large contracts
-Salesforce|Agentforce|BIG|The CRM with a Hawaiian-themed mascot
-IBM|watsonx|BIG|Mainframes, consulting and Watson
-Intel|Core Ultra|BIG|The chips inside most PCs
-Samsung|Galaxy Z Fold|BIG|Phones that fold in half
-Adobe|Creative Cloud|BIG|Photoshop by monthly subscription
-X|X Premium|BIG|The app formerly known as Twitter
-SpaceX|Starship|BIG|Reusable rockets and Mars plans
-Starlink|Starlink dish|BIG|Satellite internet from SpaceX
-Neuralink|Brain chip|BIG|Puts computer chips in human brains
-LinkedIn|LinkedIn Premium|BIG|Where everyone is humbled to announce
-YouTube|YouTube Premium|BIG|Videos with fewer ads if you pay
-Uber|Uber One|BIG|Rides, food and surge pricing
-Airbnb|Airbnb Experiences|BIG|Stay in a stranger's house, then clean it
-Sony|PlayStation 5|BIG|PlayStation, cameras and Spider-Man
-AMD|Ryzen|BIG|Nvidia's and Intel's chip rival
-OpenAI|ChatGPT Plus|AI|Makers of ChatGPT
-Anthropic|Claude|AI|AI safety company that makes Claude
-xAI|Grok|AI|Elon Musk's AI company
-Perplexity|Perplexity Pro|AI|AI answer engine that wants to replace Google
-DeepSeek|DeepSeek R1|AI|Chinese AI lab that rattled Nvidia's stock
-Mistral AI|Le Chat|AI|France's answer to OpenAI
-Midjourney|Midjourney v7|AI|AI images of popes in puffer jackets
-Character.AI|c.ai+|AI|Chat with AI versions of anyone
-Replika|Replika Pro|AI|AI companion that is always there for you
-Friend|Friend pendant|AI|AI necklace from those subway ads
-Cluely|Cluely Pro|AI|AI startup marketed as a way to cheat on everything
-Cursor|Cursor Pro|AI|AI code editor for vibe coding
-Cognition|Devin|AI|Sells Devin, the AI software engineer
-Lovable|Lovable Pro|AI|Build an app by describing it
-Hugging Face|Hub|AI|Open-source AI models with an emoji logo
-Scale AI|Data Engine|AI|Labels the data that trains AI
-Stability AI|Stable Diffusion|AI|Open-source image generation
-Runway|Gen-4|AI|AI video generation
-ElevenLabs|Voice cloning|AI|Clones any voice in minutes
-Suno|Suno Pro|AI|AI that writes songs from a prompt
-Synthesia|AI avatars|AI|AI presenters for training videos
-Jasper|Jasper AI|AI|AI marketing copywriter
-Harvey|Harvey AI|AI|AI for lawyers
-Glean|Glean Assistant|AI|AI search for your company's files
-Granola|Granola notes|AI|AI meeting notes without a bot
-Humane|AI Pin|AI|$699 AI pin, discontinued within a year
-Rabbit|R1|AI|Orange pocket AI gadget
-Figure AI|Figure 02|AI|Humanoid robots for factories
-1X|NEO|AI|Humanoid robot butler for your home
-Tesla Optimus|Optimus robot|AI|Tesla's humanoid robot
-Boston Dynamics|Spot|AI|Robot dogs that do backflips
-World|The Orb|AI|Scans your eyeball, pays you crypto
-Otter.ai|Otter Pro|AI|Transcribes every meeting you join
-Grammarly|Grammarly Pro|AI|Fixes your grammar and your tone
+Ford|F-150|CARS|America's best-selling truck for decades
+Tesla|Cybertruck|CARS|Electric cars and a stainless steel truck
+Jeep|Wrangler|CARS|SUVs whose owners wave at each other
+Toyota|Camry|CARS|Cars that never break down
+Subaru|Outback|CARS|The official car of people with dogs
+Ram|Ram 1500|CARS|Trucks with very loud commercials
+Chevrolet|Silverado|CARS|Like a rock
+Honda|Civic|CARS|The first car everyone's cousin had
+Kia|Telluride|CARS|Affordable cars and a TikTok theft trend
+Hyundai|Ioniq 5|CARS|Korean cars with a 10-year warranty
+BMW|M3|CARS|German cars, famously no turn signals
+Mercedes-Benz|G-Wagon|CARS|Luxury cars and the boxy G-Wagon
+Porsche|911|CARS|Sports cars for midlife crises
+Ferrari|SF90|CARS|Italian supercars in red
+Lamborghini|Urus|CARS|Supercars for rappers and crypto guys
+Dodge|Charger Hellcat|CARS|Muscle cars that sound like thunder
+Volkswagen|Beetle|CARS|The Beetle, the bus and diesel trouble
+Mini|Cooper|CARS|Tiny British cars
+Harley-Davidson|Street Glide|CARS|Motorcycles and leather vests
+Rivian|R1T|CARS|Electric adventure trucks
+Hummer|Hummer EV|CARS|Huge trucks, now electric
+Lexus|December to Remember|CARS|Luxury cars with giant red bows
+Cadillac|Escalade|CARS|The SUV for arriving somewhere
+Waymo|Robotaxi|CARS|Taxis with nobody in the driver's seat
+CarMax|Car buying|CARS|Used car superstore
+McDonald's|Big Mac|FOOD|Golden arches and a broken ice cream machine
+Taco Bell|Crunchwrap Supreme|FOOD|Late-night tacos
+Wendy's|Baconator|FOOD|Burgers with a savage Twitter account
+Burger King|Whopper|FOOD|Home of the Whopper
+Chick-fil-A|Chicken sandwich|FOOD|Chicken, and my pleasure
+Popeyes|Chicken sandwich|FOOD|The chicken sandwich war winner
+KFC|Bucket of chicken|FOOD|Colonel Sanders' secret recipe
+Chipotle|Burrito bowl|FOOD|Burrito bowls and portion debates
+Subway|Footlong|FOOD|Sandwich shop on every corner
+Domino's|Pizza Tracker|FOOD|Pizza you can track like a package
+Pizza Hut|Stuffed crust|FOOD|Pizza and Book It! memories
+Papa John's|Garlic sauce|FOOD|Better ingredients, better pizza
+Little Caesars|Hot-N-Ready|FOOD|Pizza! Pizza!
+Starbucks|Pumpkin Spice Latte|FOOD|Coffee with your name spelled wrong
+Dunkin'|Iced coffee|FOOD|America runs on Dunkin'
+Dutch Bros|Rebel energy drink|FOOD|Drive-thru coffee with very upbeat staff
+Panera|Bread bowl|FOOD|Soup in a bread bowl
+Sweetgreen|Harvest Bowl|FOOD|$17 salads
+Cava|Greens and grains bowl|FOOD|Mediterranean Chipotle
+Shake Shack|ShackBurger|FOOD|Burgers with a line out the door
+In-N-Out|Double-Double|FOOD|Secret menu, animal style
+Five Guys|Cajun fries|FOOD|Burgers and a bag soaked in fries
+Raising Cane's|Box combo|FOOD|Chicken fingers and Cane's sauce
+Wingstop|Lemon pepper wings|FOOD|Wings with lots of flavors
+Arby's|Roast beef|FOOD|We have the meats
+Sonic|Cherry limeade|FOOD|Drive-in with tater tots
+Dairy Queen|Blizzard|FOOD|Blizzards flipped upside down
+Krispy Kreme|Original glazed|FOOD|Doughnuts when the hot light is on
+Crumbl|Weekly cookie|FOOD|Giant cookies that change every week
+Olive Garden|Unlimited breadsticks|FOOD|When you're here, you're family
+Applebee's|2 for $25|FOOD|Eatin' good in the neighborhood
+Chili's|Triple Dipper|FOOD|Baby back ribs
+Denny's|Grand Slam|FOOD|Breakfast at 3am
+IHOP|Pancakes|FOOD|All the pancakes
+Waffle House|Hashbrowns|FOOD|Open through hurricanes
+Cheesecake Factory|Cheesecake|FOOD|A menu the size of a novel
+Buffalo Wild Wings|Wings|FOOD|Wings, beer and sports
+Hooters|Wings|FOOD|Wings with a famous uniform
+Red Lobster|Cheddar Bay Biscuits|FOOD|Endless shrimp and biscuits
+White Castle|Sliders|FOOD|Tiny burgers sold by the sack
+Jack in the Box|Tacos|FOOD|Two tacos for a buck
+Jersey Mike's|Mike's Way sub|FOOD|Subs sliced to order
+Tim Hortons|Timbits|FOOD|Canada's coffee shop
+Chuck E. Cheese|Tokens|FOOD|Where a kid can be a kid
+Poppi|Prebiotic soda|DRINK|Soda with apple cider vinegar
+Olipop|Prebiotic soda|DRINK|Old-school soda flavors, less sugar
+Liquid Death|Mountain water|DRINK|Canned water marketed like heavy metal
+Prime|Prime Hydration|DRINK|Logan Paul and KSI's sports drink
+Celsius|Energy drink|DRINK|Fitness energy drink
+Red Bull|Energy drink|DRINK|Gives you wings
+Monster|Energy drink|DRINK|Energy drinks with a claw logo
+Ghost|Energy drink|DRINK|Energy drinks in candy flavors
+Bang|Energy drink|DRINK|Energy drinks with 300mg of caffeine
+Coca-Cola|Coke Zero|DRINK|The world's most famous soda
+Pepsi|Pepsi Max|DRINK|The other cola
+Dr Pepper|Dr Pepper|DRINK|23 flavors
+Mountain Dew|Baja Blast|DRINK|Do the Dew
+Sprite|Sprite|DRINK|Obey your thirst
+Gatorade|Gatorade|DRINK|Is it in you?
+Arizona|Green tea|DRINK|Iced tea still 99 cents
+Capri Sun|Pouch|DRINK|Juice pouches you stab with a straw
+LaCroix|Sparkling water|DRINK|Sparkling water that tastes like a rumor
+Topo Chico|Mineral water|DRINK|Mexican mineral water
+Fiji|Bottled water|DRINK|Water from Fiji in a square bottle
+Smartwater|Bottled water|DRINK|Water Jennifer Aniston drinks
+Liquid IV|Hydration multiplier|DRINK|Electrolyte powder
+Athletic Brewing|Non-alcoholic IPA|DRINK|Craft beer without alcohol
+White Claw|Hard seltzer|DRINK|There ain't no laws
+Twisted Tea|Hard iced tea|DRINK|Hard iced tea
+Bud Light|Bud Light|DRINK|America's light beer
+Coors Light|Coors Light|DRINK|The world's most refreshing beer
+Modelo|Especial|DRINK|The fighting spirit beer
+Corona|Corona Extra|DRINK|Beer with a lime
+Guinness|Guinness Draught|DRINK|Irish stout poured in two parts
+Fireball|Cinnamon whisky|DRINK|Cinnamon shots
+Casamigos|Tequila|DRINK|George Clooney's tequila
+Tito's|Vodka|DRINK|Texas vodka
+Jägermeister|Jägerbomb|DRINK|German herbal liqueur
+Four Loko|Four Loko|DRINK|The drink that got its caffeine banned
+Smirnoff Ice|Smirnoff Ice|DRINK|The drink you get iced with
+Yerba Madre|Mate|DRINK|Yerba mate in a can
+Nespresso|Vertuo|DRINK|Coffee pods with George Clooney
+Keurig|K-Cup|DRINK|Single-serve coffee pods
+Oatly|Oat milk|DRINK|Oat milk with a sense of humor
+Stanley|Quencher tumbler|DRINK|The 40-ounce cup people line up for
+Owala|FreeSip bottle|DRINK|The water bottle after the Stanley
+Doritos|Cool Ranch|SNACK|Chips that leave dust on your fingers
+Cheetos|Flamin' Hot|SNACK|Orange fingers
+Takis|Fuego|SNACK|Rolled chips that burn
+Lay's|Classic|SNACK|Betcha can't eat just one
+Pringles|Sour cream and onion|SNACK|Chips in a tube
+Goldfish|Cheddar|SNACK|The snack that smiles back
+Oreo|Double Stuf|SNACK|Twist, lick, dunk
+Lunchables|Pizza Lunchables|SNACK|The lunch kit every kid wanted
+Lunchly|Lunch kit|SNACK|Lunchables rival from MrBeast, Logan Paul and KSI
+Feastables|Chocolate bar|SNACK|MrBeast's chocolate
+Kraft|Mac & Cheese|SNACK|The blue box
+Hot Pockets|Pepperoni pizza|SNACK|Lava in a sleeve
+Pop-Tarts|Frosted strawberry|SNACK|Toaster pastries
+Lucky Charms|Lucky Charms|SNACK|Magically delicious
+Cinnamon Toast Crunch|Cereal|SNACK|The taste you can see
+Cap'n Crunch|Crunch Berries|SNACK|Cereal that cuts the roof of your mouth
+Hershey's|Milk chocolate bar|SNACK|American chocolate
+Reese's|Peanut butter cups|SNACK|There's no wrong way to eat one
+M&M's|Peanut M&M's|SNACK|Melts in your mouth, not in your hand
+Skittles|Original|SNACK|Taste the rainbow
+Twinkies|Twinkies|SNACK|Snack cakes that last forever
+Little Debbie|Zebra Cakes|SNACK|Snack cakes for a dollar
+Spam|Spam|SNACK|Canned meat that never goes away
+Heinz|Ketchup|SNACK|The ketchup in the glass bottle
+Hidden Valley|Ranch|SNACK|Ranch on everything
+Uncrustables|PB&J|SNACK|Crustless sandwiches for grown athletes
+Slim Jim|Meat stick|SNACK|Snap into a Slim Jim
+Chobani|Greek yogurt|SNACK|Greek yogurt
+Ben & Jerry's|Cherry Garcia|SNACK|Ice cream with funny flavor names
+Beyond Meat|Beyond Burger|SNACK|Plant-based burgers
+Impossible Foods|Impossible Burger|SNACK|Plant burgers that bleed
+Quest|Protein bar|SNACK|Protein bars for gym people
+Magic Spoon|Cereal|SNACK|High-protein cereal for adults
+Kodiak|Power Cakes|SNACK|Protein pancake mix
+Graza|Squeeze olive oil|SNACK|Olive oil in a squeeze bottle
+Trader Joe's|Everything bagel seasoning|SHOP|Groceries with Hawaiian shirts
+Walmart|Walmart+|SHOP|Save money, live better
+Target|Target Run|SHOP|You came for toothpaste and spent $200
+Costco|$1.50 hot dog combo|SHOP|Bulk everything and a famous hot dog
+Amazon|Prime|SHOP|Everything store with two-day shipping
+Whole Foods|365 brand|SHOP|Whole paycheck
+Home Depot|12-foot skeleton|SHOP|Hardware and a giant Halloween skeleton
+Lowe's|Tools|SHOP|Home improvement
+IKEA|Billy bookcase|SHOP|Furniture you build yourself
+Best Buy|Geek Squad|SHOP|Electronics store
+CVS|Receipt|SHOP|Pharmacy with three-foot receipts
+Walgreens|Pharmacy|SHOP|At the corner of happy and healthy
+Dollar Tree|Everything $1.25|SHOP|Formerly everything a dollar
+Dollar General|Store|SHOP|Store in every small town
+Sephora|Beauty Insider|SHOP|Makeup paradise
+Ulta|Ultamate Rewards|SHOP|Beauty store
+Bath & Body Works|3-wick candle|SHOP|Candles and hand soap sales
+Victoria's Secret|Angels|SHOP|Lingerie and fashion shows
+Abercrombie|Jeans|SHOP|Mall store with a cologne cloud
+American Eagle|Jeans|SHOP|Jeans for high schoolers
+Old Navy|Performance fleece|SHOP|Gap's cheaper sibling
+Gap|Hoodie|SHOP|The logo hoodie
+H&M|Basics|SHOP|Swedish fast fashion
+Zara|Blazer|SHOP|Fast fashion from Spain
+Uniqlo|Heattech|SHOP|Japanese basics
+Nordstrom|Anniversary Sale|SHOP|Department store
+Macy's|Thanksgiving Parade|SHOP|Department store with a parade
+TJ Maxx|Clearance aisle|SHOP|Treasure hunting
+HomeGoods|Throw pillows|SHOP|Decor you didn't need
+Spirit Halloween|Costumes|SHOP|Appears in empty stores every fall
+Build-A-Bear|Bear|SHOP|Build your own stuffed animal
+Hobby Lobby|Craft supplies|SHOP|Crafts
+Petco|Pet supplies|SHOP|Where the pets go
+Chewy|Autoship|SHOP|Online pet supplies
+7-Eleven|Slurpee|SHOP|Convenience store
+Wawa|Hoagie|SHOP|Convenience store with a cult following
+Sheetz|MTO|SHOP|Gas station with made-to-order food
+Buc-ee's|Brisket sandwich|SHOP|Gas station the size of a stadium
+QVC|Today's Special Value|SHOP|Shopping on TV
+Barnes & Noble|Books|SHOP|Bookstore with a café
+Shein|Shein haul|SHOP|Ultra-fast fashion for a few dollars
+Temu|Temu app|SHOP|Shop like a billionaire
+Nike|Air Jordan|STYLE|Just do it
+Adidas|Sambas|STYLE|Three stripes
+New Balance|990s|STYLE|Dad shoes
+Hoka|Clifton|STYLE|Chunky running shoes
+On|Cloudmonster|STYLE|Swiss running shoes with holes
+Crocs|Jibbitz|STYLE|Ugly shoes, huge comeback
+Ugg|Classic boot|STYLE|Sheepskin boots
+Lululemon|Align leggings|STYLE|$100 yoga pants
+Skims|Shapewear|STYLE|Kim Kardashian's shapewear brand
+Gymshark|Vital leggings|STYLE|Gym clothes from a UK teenager's garage
+Vuori|Joggers|STYLE|Athleisure for dads who surf
+Patagonia|Better Sweater vest|STYLE|The finance bro vest
+The North Face|Nuptse puffer|STYLE|Puffer jackets
+Carhartt|Beanie|STYLE|Workwear turned fashion
+Levi's|501 jeans|STYLE|The original blue jeans
+Supreme|Box logo tee|STYLE|Streetwear with lines around the block
+Gucci|Belt|STYLE|Italian luxury
+Louis Vuitton|Monogram bag|STYLE|French luxury bags
+Hermès|Birkin|STYLE|The bag with a waitlist
+Balenciaga|Sneakers|STYLE|Very expensive weird shoes
+Ralph Lauren|Polo|STYLE|Polo shirts and old money vibes
+Vineyard Vines|Shep shirt|STYLE|Whale logo prep
+Fashion Nova|Going-out dress|STYLE|Instagram fast fashion
+Allbirds|Tree Runners|STYLE|Wool sneakers
+Warby Parker|Glasses|STYLE|Glasses you try on at home
+Ray-Ban|Wayfarer|STYLE|Classic sunglasses
+Rolex|Submariner|STYLE|The watch that means you made it
+Casio|G-Shock|STYLE|Indestructible watches
+Fenty Beauty|Gloss Bomb|STYLE|Rihanna's makeup brand
+Rare Beauty|Liquid blush|STYLE|Selena Gomez's makeup brand
+Kylie Cosmetics|Lip kit|STYLE|Kylie Jenner's lip kits
+Glossier|Boy Brow|STYLE|Millennial pink skincare
+Drunk Elephant|Skincare|STYLE|Skincare tweens fight over
+The Ordinary|Serum|STYLE|Cheap skincare with lab names
+CeraVe|Moisturizing cream|STYLE|Dermatologist-recommended moisturizer
+Olaplex|No. 3|STYLE|Hair repair in numbered bottles
+Dove|Body wash|STYLE|Real beauty
+Axe|Body spray|STYLE|Body spray for middle schoolers
+Old Spice|Swagger|STYLE|Smell like a man, man
+Dr. Squatch|Pine Tar soap|STYLE|Soap for manly men
+Manscaped|Lawn Mower 5.0|STYLE|Grooming tools for below the belt
+Dollar Shave Club|Razors|STYLE|Razors by mail
+Gillette|Razor|STYLE|The best a man can get
+Bombas|Socks|STYLE|Buy socks, one gets donated
+Figs|Scrubs|STYLE|Fashionable scrubs for nurses
+Yeezy|Slides|STYLE|Kanye's sneakers and slides
+Apple|iPhone|TECH|The iPhone and a $3,500 headset
+Google|Pixel|TECH|Search, Android and YouTube
+Microsoft|Copilot|TECH|Windows, Office and Xbox
+Meta|Ray-Ban Meta glasses|TECH|Facebook, Instagram and the metaverse
+Nvidia|GeForce RTX|TECH|Chips that power AI
+Samsung|Galaxy Z Fold|TECH|Phones that fold in half
+OpenAI|ChatGPT|TECH|Makers of ChatGPT
+TikTok|TikTok Shop|TECH|Short videos and an algorithm
+Instagram|Reels|TECH|Photos, Reels and influencers
+Facebook|Marketplace|TECH|Where your aunt shares news
+Snapchat|Streaks|TECH|Disappearing photos
+X|X Premium|TECH|The app formerly known as Twitter
+Reddit|Reddit Premium|TECH|The front page of the internet
+LinkedIn|Premium|TECH|Where everyone is humbled to announce
+Pinterest|Boards|TECH|Mood boards for everything
+YouTube|YouTube Premium|TECH|Videos with fewer ads if you pay
+Discord|Nitro|TECH|Group chats for gamers
+Twitch|Subs|TECH|Live streaming
+Spotify|Spotify Wrapped|TECH|Music and your year in review
+Duolingo|Super Duolingo|TECH|Language app with a threatening owl
+Tinder|Tinder Gold|TECH|Swipe right
+Bumble|Bumble Premium|TECH|Dating app where women message first
+Hinge|Hinge+|TECH|Dating app designed to be deleted
+Uber|Uber One|TECH|Rides and surge pricing
+Lyft|Lyft Pink|TECH|Rides with the pink mustache
+DoorDash|DashPass|TECH|Food delivery with fees on fees
+Uber Eats|Uber One|TECH|Food delivery
+Instacart|Instacart+|TECH|Someone else picks your groceries
+Airbnb|Airbnb|TECH|Stay in a stranger's house, then clean it
+Zoom|Zoom Meetings|TECH|You're on mute
+Slack|Huddles|TECH|Work chat that never stops pinging
+Microsoft Teams|Teams|TECH|The meeting app your company forced on you
+Microsoft Excel|Excel|TECH|The spreadsheet that runs the world
+PowerPoint|PowerPoint|TECH|Slide decks for every meeting
+Zillow|Zestimate|TECH|Home listings for daydreaming
+Venmo|Venmo|TECH|Pay friends back with emojis
+Cash App|Cash App Card|TECH|Send money
+Robinhood|Robinhood Gold|TECH|Free stock trading app
+Coinbase|Coinbase One|TECH|Buy and sell crypto
+Palantir|Foundry|TECH|Data analytics for spies and corporations
+SpaceX|Starship|TECH|Rockets and Mars plans
+Neuralink|Brain chip|TECH|Puts computer chips in human brains
+Ring|Video Doorbell|TECH|Doorbell cameras that watch the street
+Roomba|Roomba|TECH|Robot vacuum that eats socks
+Life360|Family locator|TECH|App that tells your parents where you are
+Waze|Navigation|TECH|Navigation with police alerts
+Yelp|Yelp Elite|TECH|Restaurant reviews
+Nextdoor|Nextdoor|TECH|Neighborhood gossip
+OnlyFans|Subscriptions|TECH|Creator subscription platform
+Cameo|Shoutout video|TECH|Celebrities record a shoutout for you
+Patreon|Memberships|TECH|Fans pay creators monthly
+Clippy|Clippy|TECH|It looks like you're writing a letter
+Siri|Siri|TECH|Apple's voice assistant
+Alexa|Echo Dot|TECH|Amazon's voice assistant
+Chase|Sapphire Reserve|MONEY|The big bank
+Bank of America|Checking|MONEY|Big bank
+Wells Fargo|Checking|MONEY|Big bank with a stagecoach
+American Express|Platinum Card|MONEY|$695 metal credit card
+Visa|Visa Signature|MONEY|Everywhere you want to be
+Mastercard|Priceless|MONEY|There are some things money can't buy
+Capital One|Venture card|MONEY|What's in your wallet?
+Goldman Sachs|Investment banking|MONEY|Wall Street bank
+Charles Schwab|Brokerage|MONEY|Brokerage for retirees
+Fidelity|401(k)|MONEY|Retirement accounts
+Vanguard|Index fund|MONEY|Boring index funds
+Rocket Mortgage|Mortgage|MONEY|Mortgage from a Super Bowl ad
+Klarna|Pay in 4|MONEY|Buy now, pay later, even for burritos
+Affirm|Pay over time|MONEY|Buy now, pay later loans
+PayPal|PayPal|MONEY|The original online payments
+Credit Karma|Credit scores|MONEY|Free credit scores
+TurboTax|TurboTax Deluxe|MONEY|Free tax filing that costs money
+H&R Block|Tax prep|MONEY|Tax preparers
+Geico|Car insurance|MONEY|15 minutes could save you 15%
+Progressive|Car insurance|MONEY|Flo and the Name Your Price tool
+State Farm|Insurance|MONEY|Like a good neighbor
+Allstate|Insurance|MONEY|Are you in good hands?
+Liberty Mutual|Insurance|MONEY|Only pay for what you need
+Zelle|Transfers|MONEY|Bank transfers in minutes
+Delta|SkyMiles|TRAVEL|The airline that thinks it's luxury
+United|MileagePlus|TRAVEL|Fly the friendly skies
+American Airlines|AAdvantage|TRAVEL|America's biggest airline
+Southwest|Open seating|TRAVEL|Bags fly free
+Spirit Airlines|Bare Fare|TRAVEL|The yellow airline that charges for everything
+Frontier|Low fares|TRAVEL|Animal-tail airline with tiny seats
+JetBlue|Mint|TRAVEL|Airline with free Wi-Fi
+Ryanair|Seat|TRAVEL|Europe's cheapest airline
+Emirates|First class|TRAVEL|Airline with showers in first class
+Marriott|Bonvoy|TRAVEL|Hotel chain
+Hilton|Honors|TRAVEL|Hotel chain
+Holiday Inn|Express|TRAVEL|Stayed at a Holiday Inn Express last night
+Motel 6|Room|TRAVEL|We'll leave the light on for you
+Carnival|Cruise|TRAVEL|Party cruises
+Royal Caribbean|Icon of the Seas|TRAVEL|Giant cruise ships
+Disney World|Lightning Lane|TRAVEL|The most magical place on Earth
+Universal Studios|Express Pass|TRAVEL|Theme parks with Harry Potter
+Six Flags|Season pass|TRAVEL|Roller coasters
+Expedia|One Key|TRAVEL|Online travel booking
+Booking.com|Genius|TRAVEL|Hotel booking site
+Hertz|Rental car|TRAVEL|Rental cars
+Enterprise|Rental car|TRAVEL|We'll pick you up
+Greyhound|Bus ticket|TRAVEL|Bus across America
+Amtrak|Acela|TRAVEL|American trains
+ESPN|SportsCenter|PLAY|Sports network
+NFL|Sunday Ticket|PLAY|Pro football
+NBA|League Pass|PLAY|Pro basketball
+MLB|MLB.TV|PLAY|Pro baseball
+WWE|WrestleMania|PLAY|Pro wrestling
+UFC|Pay-per-view|PLAY|Mixed martial arts
+NASCAR|Daytona 500|PLAY|Stock car racing
+PGA Tour|Golf|PLAY|Pro golf
+DraftKings|Sportsbook|PLAY|Sports betting
+FanDuel|Sportsbook|PLAY|Sports betting
+Netflix|Premium plan|PLAY|Streaming that ended password sharing
+Disney+|Disney+|PLAY|Disney, Marvel and Star Wars
+HBO Max|HBO Max|PLAY|HBO's streaming service, renamed twice
+Hulu|Hulu|PLAY|TV streaming
+Peacock|Peacock|PLAY|NBC's streaming service
+Paramount+|Paramount+|PLAY|CBS streaming
+Marvel|Avengers|PLAY|Superhero movies
+Pixar|Toy Story|PLAY|Animated movies
+Hallmark|Christmas movies|PLAY|The same Christmas movie 40 times
+Nickelodeon|Slime|PLAY|Kids' TV
+Cartoon Network|Adult Swim|PLAY|Cartoons
+PlayStation|PlayStation 5|PLAY|Sony's game console
+Xbox|Game Pass|PLAY|Microsoft's game console
+Nintendo|Switch 2|PLAY|Mario, Zelda and Switch
+Fortnite|V-Bucks|PLAY|Battle royale with dances
+Roblox|Robux|PLAY|Games made by kids for kids
+Call of Duty|Warzone|PLAY|Military shooter
+Minecraft|Minecraft|PLAY|Blocks
+Pokémon|Pokémon cards|PLAY|Gotta catch 'em all
+Lego|Lego set|PLAY|Bricks that hurt to step on
+Barbie|Dreamhouse|PLAY|Mattel's doll
+Monopoly|Monopoly|PLAY|The game that ends friendships
+Nerf|Blaster|PLAY|Foam darts
+Hot Wheels|Track set|PLAY|Toy cars
+Funko|Funko Pop|PLAY|Big-headed vinyl figures
+AG1|Athletic Greens|HOME|Green powder from every podcast
+Hims & Hers|Hair loss kit|HOME|Telehealth for hair loss and more
+Ro|GLP-1 program|HOME|Telehealth weight-loss shots
+Ozempic|Ozempic|HOME|The weight-loss shot everyone's talking about
+Peloton|Bike+|HOME|$2,500 bike with a screen
+Planet Fitness|Black Card|HOME|Judgment-free zone with pizza nights
+Equinox|Membership|HOME|Luxury gym
+SoulCycle|Spin class|HOME|Candlelit spin class
+Orangetheory|Class|HOME|Workouts in orange light
+CrossFit|WOD|HOME|You'll hear about it
+WeightWatchers|Points|HOME|Diet program with points
+Noom|Noom Med|HOME|Psychology-based weight loss
+Calm|Sleep Stories|HOME|Meditation app
+Headspace|Headspace|HOME|Meditation app
+BetterHelp|Online therapy|HOME|Therapy app from every podcast
+Huel|Complete meal shake|HOME|Nutritionally complete powder
+Goop|Goop candle|HOME|Gwyneth Paltrow's wellness brand
+Blueprint|Longevity stack|HOME|Bryan Johnson's don't-die regimen
+Oura|Oura Ring|HOME|Smart ring that judges your sleep
+Whoop|Whoop band|HOME|Wristband that tracks your recovery
+23andMe|DNA kit|HOME|DNA tests
+Theragun|Massage gun|HOME|Massage gun
+Eight Sleep|Pod|HOME|Smart mattress cover
+Casper|Mattress in a box|HOME|Mattress that arrives rolled up
+Purple|Mattress|HOME|Mattress tested with raw eggs
+Tempur-Pedic|Mattress|HOME|Mattress you sink into
+Sleep Number|Smart bed|HOME|Bed with a sleep score
+MyPillow|Pillow|HOME|Pillows sold in nonstop infomercials
+Squatty Potty|Toilet stool|HOME|Toilet stool from a unicorn ad
+Tushy|Bidet|HOME|Bidets with a sense of humor
+Dyson|V15 vacuum|HOME|Vacuums and $500 hair dryers
+Instant Pot|Instant Pot|HOME|Pressure cooker everyone owns
+Ninja|Creami|HOME|Ice cream maker that went viral
+Clorox|Bleach|HOME|Bleach
+Tide|Tide Pods|HOME|Laundry pods, not a snack
+Febreze|Air freshener|HOME|Fabric refresher
+Lysol|Disinfectant spray|HOME|Disinfectant
+Charmin|Toilet paper|HOME|Toilet paper with bears
+Scrub Daddy|Sponge|HOME|Smiley-face sponge from Shark Tank
+Swiffer|WetJet|HOME|Mop replacement
+OxiClean|Stain remover|HOME|Billy Mays' stain remover
+ShamWow|ShamWow|HOME|You following me, camera guy?
+Magic Bullet|Blender|HOME|Tiny blender from infomercials
+George Foreman|Grill|HOME|Knock out the fat
+Yankee Candle|Jar candle|HOME|Candles that smell like seasons
 FTX|FTT token|FLOP|Crypto exchange that collapsed in 2022
 Theranos|Edison blood test|FLOP|Blood-testing startup exposed as a fraud
 WeWork|Hot desk|FLOP|Office sharing, once valued at $47 billion
-Juicero|Juice Press|FLOP|$400 Wi-Fi juicer you could squeeze by hand
 Fyre Festival|VIP villa|FLOP|Luxury festival that served cheese sandwiches
+Juicero|Juice Press|FLOP|$400 Wi-Fi juicer you could squeeze by hand
 Quibi|Quick Bites|FLOP|$1.75 billion streaming app that lasted six months
 Enron|Energy trading|FLOP|Energy giant that collapsed in an accounting scandal
-Pets.com|Sock puppet|FLOP|Dot-com pet store famous for its mascot
-Webvan|Grocery delivery|FLOP|1999 grocery delivery, two decades too early
 MoviePass|Unlimited movies|FLOP|A movie a day for $9.95 a month
-Celsius Network|Earn interest|FLOP|Crypto lender that froze withdrawals
-Terra|UST stablecoin|FLOP|Stablecoin that stopped being stable
-Wirecard|Card payments|FLOP|German fintech with €1.9 billion missing
-Nikola|Nikola One truck|FLOP|Electric truck filmed rolling down a hill
-Fisker|Fisker Ocean|FLOP|Electric SUV maker that went bankrupt
-Frank|Student aid app|FLOP|Startup JPMorgan bought for its (fake) users
+Pets.com|Sock puppet|FLOP|Dot-com pet store famous for its mascot
+Bed Bath & Beyond|20% off coupon|FLOP|The coupon store that went bankrupt
+Toys "R" Us|Geoffrey the Giraffe|FLOP|The toy store every kid loved, then bankruptcy
+Sears|Catalog|FLOP|The everything store before Amazon
+New Coke|New Coke|FLOP|The formula change Coca-Cola took back
+Crystal Pepsi|Crystal Pepsi|FLOP|Clear cola from 1992
+Google Glass|Glass|FLOP|Smart glasses that made people say glasshole
+Segway|Segway PT|FLOP|Was going to change cities forever
+Humane|AI Pin|FLOP|$699 AI pin, discontinued within a year
+Juul|Vape|FLOP|Vape brand that settled billions in lawsuits
 Silicon Valley Bank|Startup banking|FLOP|Startups' bank that collapsed in 2023
-Better.com|Mortgages|FLOP|CEO laid off 900 people on one Zoom call
-Hyperloop One|Hyperloop pod|FLOP|Tube trains that never left the test track
-Magic Leap|Magic Leap 2|FLOP|AR headset that raised billions
-Jawbone|UP band|FLOP|Fitness bands, then liquidation
-Zume Pizza|Robot pizza truck|FLOP|Robots baking pizza in moving trucks
-Byju's|Learning app|FLOP|India's edtech giant that unraveled
-Google+|Circles|FLOP|Google's social network nobody joined
-Google Glass|Glass Explorer Edition|FLOP|Smart glasses that made people say glasshole
+Nikola|Nikola One|FLOP|Electric truck filmed rolling down a hill
 Clubhouse|Rooms|FLOP|The audio app everyone used in 2021
 Vine|6-second videos|FLOP|Six-second videos, gone too soon
-Segway|Segway PT|FLOP|Was going to change cities forever
-Mirror|Smart mirror|FLOP|$1,500 workout mirror Lululemon gave up on
-Bird|Bird scooter|FLOP|Scooters on every sidewalk, then bankruptcy
-Cruise|Robotaxi|FLOP|GM's robotaxi unit, shut down in 2024
-Lordstown Motors|Endurance pickup|FLOP|Electric pickup maker that went bankrupt
-Babylon Health|AI doctor|FLOP|Health app once valued at $4 billion
-Wish|Wish app|FLOP|Marketplace for what you ordered vs. what you got
-Allbirds|Tree Runners|DTC|Wool sneakers for tech workers
-Warby Parker|Prescription glasses|DTC|Glasses you try on at home
-Casper|Mattress in a box|DTC|Mattress that arrives rolled up
-Purple|Purple mattress|DTC|Mattress tested with raw eggs
-Away|Carry-on suitcase|DTC|Instagram-famous suitcases
-Glossier|Boy Brow|DTC|Millennial pink skincare
-Figs|Scrubs|DTC|Fashionable scrubs for doctors and nurses
-Bombas|Socks|DTC|Buy socks, one gets donated
-Dollar Shave Club|Razor subscription|DTC|Razors by mail, sold to Unilever for $1 billion
-Harry's|Razors|DTC|Razor startup that took on Gillette
-Quip|Electric toothbrush|DTC|Subscription toothbrushes
-Brooklinen|Luxe sheets|DTC|Bedsheets from podcast ads
-Manscaped|Lawn Mower 5.0|DTC|Grooming tools for below the belt
-Ridge|Ridge Wallet|DTC|Metal wallet from every podcast ad
-True Classic|Crew neck tee|DTC|T-shirts for guys with big arms
-Gymshark|Vital leggings|DTC|Gym clothes from a UK teenager's garage
-Skims|Shapewear|DTC|Kim Kardashian's shapewear brand
-Fashion Nova|Going-out dress|DTC|Instagram fast fashion
-Shein|Shein app|DTC|Ultra-fast fashion for a few dollars
-Temu|Temu app|DTC|Shop like a billionaire
-Stanley|Quencher tumbler|DTC|The 40-ounce cup people line up for
-Owala|FreeSip bottle|DTC|The water bottle after the Stanley
-YETI|Rambler tumbler|DTC|$40 coolers and cups
-Crocs|Jibbitz charms|DTC|Ugly shoes, huge comeback
-Hoka|Clifton|DTC|Chunky running shoes
-On|Cloudmonster|DTC|Swiss running shoes with holes
-Lululemon|Align leggings|DTC|$100 yoga pants
-Vuori|Performance joggers|DTC|Athleisure for dads who surf
-Patagonia|Better Sweater vest|DTC|The finance bro uniform vest
-Liquid Death|Mountain water|DTC|Canned water marketed like heavy metal
-Stitch Fix|Fix box|DTC|Stylist picks clothes and mails them
-Rent the Runway|Unlimited rentals|DTC|Rent designer dresses
-Honey|Browser extension|DTC|Coupon extension PayPal bought for $4 billion
-Blue Apron|Meal kit|DTC|Meal kits that started the trend
-HelloFresh|Meal kit|DTC|Meal kits from every YouTube sponsor
-Rothy's|The Flat|DTC|Shoes made from plastic bottles
-Kylie Cosmetics|Lip kit|DTC|Kylie Jenner's lip kits
-Fenty Beauty|Gloss Bomb|DTC|Rihanna's makeup brand
-Rare Beauty|Liquid blush|DTC|Selena Gomez's makeup brand
-Our Place|Always Pan|DTC|The one pan that replaces eight
-Caraway|Cookware set|DTC|Nonstick pans in pastel colors
-Hydro Flask|Wide mouth bottle|DTC|VSCO girl water bottle
-Mack Weldon|Underwear|DTC|Underwear for guys who read Hacker News
-Parade|Underwear|DTC|Gen Z underwear brand
-Chubbies|Shorts|DTC|Short shorts for the weekend
-Hims & Hers|Hair loss kit|WELL|Telehealth for hair loss and more
-Ro|GLP-1 program|WELL|Telehealth weight-loss shots
-Peloton|Bike+|WELL|$2,500 bike with a screen
-Oura|Oura Ring|WELL|Smart ring that judges your sleep
-Whoop|Whoop MG|WELL|Wristband that tracks your recovery
-Eight Sleep|Pod 4|WELL|Smart mattress cover for founders
-Blueprint|Longevity stack|WELL|Bryan Johnson's don't-die regimen
-AG1|Athletic Greens|WELL|Green powder from every podcast
-Huel|Complete meal shake|WELL|Nutritionally complete powder
-Soylent|Meal shake|WELL|Food replacement for programmers
-Goop|Goop candle|WELL|Gwyneth Paltrow's wellness brand
-Calm|Calm Premium|WELL|Meditation app with sleep stories
-Headspace|Headspace Plus|WELL|Meditation app
-Noom|Noom Med|WELL|Psychology-based weight loss
-MyFitnessPal|Premium|WELL|Calorie counting app
-Strava|Strava subscription|WELL|If it's not on Strava, it didn't happen
-23andMe|DNA kit|WELL|DNA tests, then bankruptcy
-Function Health|100+ lab tests|WELL|Tests your blood for everything
-Prenuvo|Full-body MRI|WELL|Full-body scans for the worried well
-BetterHelp|Online therapy|WELL|Therapy app from every podcast ad
-Cerebral|Online therapy|WELL|Mental health telehealth startup
-Therabody|Theragun|WELL|Massage gun
-Hyperice|Normatec boots|WELL|Compression boots for recovery
-Tonal|Tonal 2|WELL|Wall-mounted strength trainer
-Liquid IV|Hydration multiplier|WELL|Electrolyte powder
-Zocdoc|Doctor booking|WELL|Book a doctor online
-Teladoc|Virtual visits|WELL|Telehealth doctor visits
-Fitbit|Charge 6|WELL|The original step counter
-Calo|Meal plans|WELL|Meal plan delivery for macro counters
-Beyond Meat|Beyond Burger|FOOD|Plant-based burgers
-Impossible Foods|Impossible Burger|FOOD|Plant burgers that bleed
-Oatly|Oat milk|FOOD|Oat milk with a sense of humor
-Prime|Prime Hydration|FOOD|Logan Paul and KSI's sports drink
-Celsius|Energy drink|FOOD|Fitness energy drink
-Athletic Brewing|Non-alcoholic IPA|FOOD|Craft beer without alcohol
-Olipop|Prebiotic soda|FOOD|Soda that's good for your gut
-Poppi|Prebiotic soda|FOOD|Soda brand from Shark Tank
-Sweetgreen|Infinite Kitchen|FOOD|Salads made by robots
-Starbucks|Mobile Order|FOOD|Coffee chain run on an app
-Domino's|Pizza Tracker|FOOD|Pizza company that acts like a tech company
-Magic Spoon|Cereal|FOOD|High-protein cereal for adults
-Feastables|Chocolate bar|FOOD|MrBeast's chocolate company
-Lunchly|Lunch kit|FOOD|Lunchables rival from MrBeast, Logan Paul and KSI
-Daily Harvest|Smoothie cups|FOOD|Frozen smoothies by subscription
-Graza|Squeeze olive oil|FOOD|Olive oil in a squeeze bottle
-Instant Pot|Instant Pot Duo|FOOD|Pressure cooker everyone owns
-Ninja|Creami|FOOD|Ice cream maker that went viral
-Traeger|Wi-Fi pellet grill|FOOD|Grills you control from your phone
-Coinbase|Coinbase One|CRYPTO|America's biggest crypto exchange
-Binance|Binance Exchange|CRYPTO|World's largest crypto exchange
-Kraken|Kraken Pro|CRYPTO|Crypto exchange
-Gemini|Gemini Exchange|CRYPTO|Crypto exchange from the Winklevoss twins
-Crypto.com|Crypto.com Card|CRYPTO|Crypto app that bought an arena's name
-Strategy|Bitcoin treasury|CRYPTO|Software company that mostly buys bitcoin
-Yuga Labs|Bored Ape NFT|CRYPTO|Makers of the Bored Ape Yacht Club
-OpenSea|NFT marketplace|CRYPTO|Where people bought JPEGs for millions
-Tether|USDT|CRYPTO|The biggest stablecoin
-Circle|USDC|CRYPTO|Stablecoin company
-Ledger|Nano X|CRYPTO|Crypto hardware wallet
-Pump.fun|Memecoin launchpad|CRYPTO|Launch a memecoin in one click
-Polymarket|Prediction markets|CRYPTO|Bet on anything, on the blockchain
-Kalshi|Event contracts|CRYPTO|Legal betting on real-world events
-Sky Mavis|Axie Infinity|CRYPTO|Play-to-earn crypto game
-Solana Labs|Saga phone|CRYPTO|Crypto phone from Solana
-Bitmain|Antminer|CRYPTO|Bitcoin mining machines
-Stripe|Stripe Payments|FIN|Payments infrastructure for the internet
-PayPal|PayPal Checkout|FIN|The original online payments company
-Venmo|Venmo Card|FIN|Pay friends back with emojis
-Cash App|Cash App Card|FIN|Send money and buy bitcoin
-Block|Square Register|FIN|Square, Cash App and Afterpay
-Robinhood|Robinhood Gold|FIN|Free stock trading app
-Chime|SpotMe|FIN|Mobile banking with no fees
-SoFi|SoFi Money|FIN|Online banking with a stadium
-Klarna|Pay in 4|FIN|Buy now, pay later, even for burritos
-Affirm|Pay over time|FIN|Buy now, pay later loans
-Afterpay|Pay in 4|FIN|Buy now, pay later
-Revolut|Revolut Ultra|FIN|Global money app
-Wise|Wise Account|FIN|Cheap international transfers
-Brex|Brex Card|FIN|Corporate cards for startups
-Ramp|Ramp Card|FIN|Corporate cards that save money
-Mercury|Mercury Banking|FIN|Banking for startups
-Plaid|Plaid Link|FIN|Connects apps to your bank
-TurboTax|TurboTax Deluxe|FIN|Free tax filing that costs money
-Credit Karma|Credit scores|FIN|Free credit scores
-NerdWallet|Card comparisons|FIN|Personal finance advice
-Acorns|Round-ups|FIN|Invests your spare change
-Wealthfront|Automated investing|FIN|Robo-advisor investing
-American Express|Platinum Card|FIN|$695 metal credit card
-Zelle|Zelle transfers|FIN|Bank transfers in minutes
-Rocket Mortgage|Rocket Mortgage|FIN|Mortgage from a Super Bowl ad
-Carta|Cap table|FIN|Tracks startup equity
-Gusto|Gusto Payroll|FIN|Payroll for small businesses
-Rippling|Rippling HR|FIN|HR, IT and payroll in one app
-Deel|Deel EOR|FIN|Hire and pay people in any country
-Expensify|Expensify Card|FIN|Expense reports from receipt photos
-QuickBooks|QuickBooks Online|FIN|Accounting software for small business
-Toast|Toast POS|FIN|The tablet asking you to tip 25%
-Palantir|Foundry|DEF|Data analytics for spies and corporations
-Anduril|Lattice|DEF|Defense tech from the Oculus founder
-Clearview AI|Facial recognition|DEF|Face search built from scraped photos
-Flock Safety|License plate cameras|DEF|License plate cameras for neighborhoods
-Axon|Taser 10|DEF|Tasers and body cameras
-Shield AI|Hivemind|DEF|AI pilots for military aircraft
-Skydio|X10 drone|DEF|Self-flying drones
-Lockheed Martin|F-35|DEF|Makes the F-35 fighter jet
-Boeing|Starliner|DEF|Planes, rockets and the Starliner capsule
-Blue Origin|New Shepard|DEF|Jeff Bezos's rocket company
-Rocket Lab|Electron rocket|DEF|Small rockets for satellites
-Virgin Galactic|Spaceflight ticket|DEF|Space tourism flights
-NSO Group|Pegasus|DEF|Israeli maker of Pegasus phone spyware
-Ring|Video Doorbell|DEF|Doorbell cameras that watch the street
-Life360|Family locator|DEF|App that tells your parents where you are
-Citizen|Crime alerts|DEF|App that alerts you to every nearby crime
-Slack|Huddles|SAAS|Work chat that never stops pinging
-Zoom|Zoom Meetings|SAAS|You're on mute
-Microsoft Teams|Teams Premium|SAAS|The meeting app your company forced on you
-Google Workspace|Gmail|SAAS|Gmail, Docs, Sheets and Meet
-Notion|Notion AI|SAAS|All-in-one workspace for productivity nerds
-Asana|Asana Business|SAAS|Project management with a confetti unicorn
-Monday.com|Work OS|SAAS|Colorful project boards from YouTube ads
-ClickUp|ClickUp Unlimited|SAAS|One app to replace them all
-Linear|Linear Issues|SAAS|Issue tracking for startups that care about design
-Jira|Jira Software|SAAS|Tickets, sprints and story points
-Confluence|Confluence Cloud|SAAS|Where documentation goes to die
-Trello|Trello Premium|SAAS|Kanban boards for to-dos
-Airtable|Interfaces|SAAS|Spreadsheet that thinks it's a database
-Miro|Miro Boards|SAAS|Online whiteboard full of sticky notes
-Figma|Dev Mode|SAAS|Collaborative design tool Adobe tried to buy
-Canva|Canva Pro|SAAS|Design for people who aren't designers
-Loom|Loom Business|SAAS|Video messages instead of meetings
-Calendly|Calendly Teams|SAAS|Here's my Calendly
-DocuSign|eSignature|SAAS|Sign here, initial here, date here
-Dropbox|Dropbox Plus|SAAS|Cloud storage, rejected by Steve Jobs
-Zapier|Zaps|SAAS|Connects apps so you don't have to
-HubSpot|CRM|SAAS|Marketing, sales and service CRM
-Zendesk|Support Suite|SAAS|Customer support tickets
-Intercom|Fin AI Agent|SAAS|The chat bubble on every website
-Mailchimp|Email campaigns|SAAS|Email marketing with a monkey
-Gong|Revenue Intelligence|SAAS|Records every sales call
-Outreach|Sales sequences|SAAS|Automates your cold emails
-ZoomInfo|SalesOS|SAAS|Finds anyone's work phone number
-Apollo.io|Apollo|SAAS|Sales leads and cold email
-Workday|Workday HCM|SAAS|HR software with a confusing login page
-ServiceNow|IT tickets|SAAS|IT help desk for big companies
-SAP|S/4HANA|SAAS|ERP software that runs big corporations
-Datadog|Monitoring|SAAS|Monitoring with famously big bills
-Snowflake|Data Cloud|SAAS|Cloud data warehouse
-Databricks|Lakehouse|SAAS|Data and AI platform
-GitHub|Copilot|SAAS|Where developers store their code
-CrowdStrike|Falcon|SAAS|Security software behind the 2024 global IT outage
-Okta|Single sign-on|SAAS|One login for every work app
-1Password|1Password Teams|SAAS|Password manager
-LastPass|LastPass Premium|SAAS|Password manager with a breach history
-Superhuman|Superhuman Mail|SAAS|$30-a-month email app
-Lattice|Performance reviews|SAAS|Performance review software
-BambooHR|BambooHR Core|SAAS|HR software for small companies
-Typeform|Typeform Plus|SAAS|One question at a time forms
-SurveyMonkey|Survey plan|SAAS|Online surveys
-Webex|Webex Meetings|SAAS|Cisco's video meetings
-Hootsuite|Hootsuite Pro|SAAS|Schedules social media posts
-Squarespace|Websites|SAAS|Website builder from every podcast
-Wix|Wix Studio|SAAS|Drag-and-drop website builder
-Shopify|Shopify Checkout|SAAS|Online store builder
-GoDaddy|Domains|SAAS|Domain names and Super Bowl ads
-Twilio|SMS API|SAAS|APIs for texts and calls
-Stack Overflow|Stack Overflow for Teams|SAAS|Where developers copy code from
-PagerDuty|Incident alerts|SAAS|Wakes up engineers at 3am
-Microsoft Excel|Excel|SAAS|The spreadsheet that runs the world
-Microsoft PowerPoint|PowerPoint|SAAS|Slide decks for every meeting
-Microsoft Outlook|Outlook|SAAS|Corporate email and calendar
-Clippy|Clippy|SAAS|It looks like you're writing a letter
-Ticketmaster|Verified Fan|SAAS|Concert tickets plus a lot of fees
-McKinsey|Strategy deck|SAAS|Consultants who make the slide deck
-Deloitte|Digital transformation|SAAS|Consulting and accounting giant
-Accenture|Consulting|SAAS|Giant IT consulting firm
-Comcast|Xfinity|SAAS|Cable and internet everyone complains about
-Verizon|5G Home Internet|SAAS|Can you hear me now
-T-Mobile|Magenta MAX|SAAS|The magenta wireless carrier
-TikTok|TikTok Shop|APP|Short videos and an algorithm
-Instagram|Reels|APP|Photos, Reels and influencers
-Facebook|Marketplace|APP|Where your aunt shares news
-WhatsApp|WhatsApp Business|APP|Messaging for the whole world
-Snapchat|Snapchat+|APP|Disappearing photos and streaks
-Threads|Threads app|APP|Meta's Twitter clone
-Bluesky|Custom feeds|APP|Where people went after Twitter
-Reddit|Reddit Premium|APP|The front page of the internet
-Pinterest|Pinterest Ads|APP|Mood boards for everything
-Tumblr|Tumblr Premium|APP|Blogging and fandoms
-Discord|Nitro|APP|Group chats for gamers
-Telegram|Telegram Premium|APP|Messaging app with huge channels
-Signal|Signal Messenger|APP|Encrypted messaging
-BeReal|BeReal app|APP|Post a photo when the notification goes off
-Truth Social|Truth+|APP|Social network from Trump Media
-Rumble|Rumble Premium|APP|Video platform alternative to YouTube
-Twitch|Twitch Turbo|APP|Live streaming for gamers
-Kick|Kick streaming|APP|Streaming platform that pays streamers big
-OnlyFans|Subscriptions|APP|Creator subscription platform
-Patreon|Memberships|APP|Fans pay creators monthly
-Cameo|Personalized video|APP|Celebrities record a shoutout for you
-Substack|Paid subscriptions|APP|Newsletters people actually pay for
-Medium|Membership|APP|Blog posts behind a paywall
-Quora|Quora+|APP|Questions answered by strangers
-Nextdoor|Nextdoor Ads|APP|Neighborhood gossip
-Yelp|Yelp Elite|APP|Restaurant reviews with stars
-Tinder|Tinder Gold|APP|Swipe right
-Bumble|Bumble Premium|APP|Dating app where women message first
-Hinge|Hinge+|APP|Dating app designed to be deleted
-Raya|Raya membership|APP|Exclusive dating app for celebrities
-Grindr|Grindr Unlimited|APP|Dating app for gay men
-Duolingo|Super Duolingo|APP|Language app with a threatening owl
-Spotify|Spotify Wrapped|APP|Music streaming and your year in review
-SoundCloud|SoundCloud Go+|APP|Where rappers get discovered
-Shazam|Shazam|APP|Names any song playing
-Zillow|Zestimate|APP|Home listings for daydreaming
-Redfin|Redfin agents|APP|Real estate search
-Yik Yak|Yak feed|APP|Anonymous campus gossip
-Linktree|Linktree Pro|APP|The link in bio
-Goodreads|Reading challenge|APP|Social network for book readers
-Letterboxd|Letterboxd Pro|APP|Movie reviews for film bros
-AllTrails|AllTrails+|APP|Hiking trail maps
-Waze|Waze navigation|APP|Navigation with police alerts
-GasBuddy|Gas prices|APP|Finds the cheapest gas
-CapCut|CapCut Pro|APP|Video editor behind every TikTok
-Etsy|Etsy Ads|APP|Handmade goods and mass-made goods
-eBay|eBay Motors|APP|Online auctions since 1995
-Depop|Depop shop|APP|Gen Z resale marketplace
-Poshmark|Posh Party|APP|Sell your closet
-StockX|Sneaker resale|APP|Stock market for sneakers
-Whatnot|Live auctions|APP|Live shopping for collectibles
-Wikipedia|Wikipedia|APP|The free encyclopedia
-Audible|Audible Premium Plus|APP|Audiobooks from Amazon
-Kindle|Kindle Unlimited|APP|E-books from Amazon
-ChatGPT|ChatGPT Pro|APP|The chatbot everyone uses
-Uber Eats|Uber One|GIG|Food delivery from Uber
-DoorDash|DashPass|GIG|Food delivery with fees on fees
-Instacart|Instacart+|GIG|Someone else picks your groceries
-Grubhub|Grubhub+|GIG|Food delivery
-Postmates|Unlimited|GIG|Delivery for anything
-Gopuff|Fam membership|GIG|Snacks delivered at 2am
-TaskRabbit|IKEA assembly|GIG|Pay someone to build your IKEA furniture
-Rover|Dog sitting|GIG|Find a dog sitter
-Wag|Dog walking|GIG|On-demand dog walkers
-Fiverr|Fiverr Pro|GIG|Freelancers starting at five dollars
-Upwork|Upwork Business|GIG|Freelancer marketplace
-Lyft|Lyft Pink|GIG|Rides with the pink mustache
-Lime|Lime scooter|GIG|Electric scooters and bikes
-Turo|Turo Go|GIG|Rent a stranger's car
-Vrbo|Vacation rentals|GIG|Vacation home rentals
-Thumbtack|Find a pro|GIG|Hire a plumber or a DJ
-Angi|Home services|GIG|Home repair pros
-Shipt|Shipt membership|GIG|Target delivery
-Amazon Flex|Delivery blocks|GIG|Deliver Amazon packages in your own car
-Waymo|Waymo One|MOB|Self-driving taxis with no driver
-Zoox|Robotaxi|MOB|Amazon's toaster-shaped robotaxi
-Rivian|R1T truck|MOB|Electric adventure trucks
-Lucid Motors|Lucid Air|MOB|Luxury electric sedans
-Polestar|Polestar 2|MOB|Volvo's electric spinoff
-Carvana|Car vending machine|MOB|Buy a car from a giant vending machine
-Hopper|Price Freeze|MOB|Predicts cheap flights
-Kayak|Price alerts|MOB|Flight search
-Expedia|One Key|MOB|Online travel booking
-Booking.com|Genius|MOB|Hotel booking site
-Tripadvisor|Reviews|MOB|Travel reviews
-The Boring Company|Vegas Loop|MOB|Tunnels for Teslas under Las Vegas
-Onewheel|Onewheel GT|MOB|Electric one-wheeled skateboard
-Blade|Helicopter rides|MOB|Helicopter rides to the Hamptons
-Meta Quest|Quest 3|HW|VR headsets
-Nest|Learning Thermostat|HW|Google's smart thermostat
-iRobot|Roomba|HW|Robot vacuums
-Sonos|Sonos Ace|HW|Wireless speakers and headphones
-Dyson|Zone headphones|HW|Headphones with an air purifier mask
-DJI|Mavic drone|HW|Consumer camera drones
-GoPro|HERO camera|HW|Action cameras
-Garmin|Fenix watch|HW|GPS watches for marathoners
-Logitech|MX Master mouse|HW|Mice and keyboards
-Razer|Blade laptop|HW|Gaming laptops with RGB lights
-Nothing|Phone (3)|HW|Phones with see-through backs
-Google Pixel|Pixel 10|HW|Google's phone
-Framework|Framework Laptop|HW|Repairable laptop
-Raspberry Pi|Raspberry Pi 5|HW|Tiny, cheap computers
-Teenage Engineering|OP-1 field|HW|Very expensive tiny synthesizers
-Light Phone|Light Phone III|HW|Minimalist phone to escape your phone
-Bose|QuietComfort Ultra|HW|Noise-canceling headphones
-Beats|Studio Pro|HW|Headphones by Dr. Dre
-Owlet|Smart Sock|HW|Baby monitor sock
-Snoo|Smart bassinet|HW|Robot bassinet that rocks your baby
-Tile|Tile Pro|HW|Bluetooth trackers
-Withings|Smart scale|HW|Wi-Fi bathroom scale
-Molekule|Air purifier|HW|Air purifier with big claims
-Roku|Roku Ultra|HW|Streaming TV devices
-Kodak|Instant camera|HW|Film photography company
-Polaroid|Polaroid Now|HW|Instant cameras
-Nintendo|Switch 2|GAME|Mario, Zelda and Switch
-PlayStation|PlayStation Plus|GAME|Sony's game console
-Xbox|Game Pass|GAME|Microsoft's game console
-Valve|Steam Deck|GAME|Steam and the Steam Deck
-Epic Games|Fortnite|GAME|Fortnite and Unreal Engine
-Roblox|Robux|GAME|Games made by kids for kids
-Unity|Unity Engine|GAME|Game engine with a runtime fee fiasco
-Electronic Arts|EA Sports FC|GAME|FIFA, Madden and microtransactions
-Activision|Call of Duty|GAME|Call of Duty publisher
-Ubisoft|Assassin's Creed|GAME|Assassin's Creed publisher
-Rockstar Games|GTA VI|GAME|The GTA VI release date
-Riot Games|League of Legends|GAME|League of Legends and Valorant
-Blizzard|World of Warcraft|GAME|Warcraft, Diablo and Overwatch
-Mojang|Minecraft|GAME|Makers of Minecraft
-Niantic|Pokémon GO|GAME|Augmented reality games
-King|Candy Crush|GAME|Makers of Candy Crush
-Supercell|Clash Royale|GAME|Mobile game studio from Finland
-GameStop|PowerUp Rewards|GAME|Video game store and meme stock
-AMC Theatres|A-List|GAME|Movie theaters and meme stock
-Chess.com|Diamond membership|GAME|Online chess
-NYT Games|Wordle|GAME|Wordle, Connections and the crossword
-DraftKings|Sportsbook|GAME|Sports betting
-FanDuel|Sportsbook|GAME|Sports betting
-PrizePicks|Pick'em|GAME|Daily fantasy pick'em
-Disney+|Disney+ Premium|GAME|Disney, Marvel and Star Wars
-HBO Max|HBO Max Ultimate|GAME|HBO's streaming service, renamed twice
-Hulu|Hulu + Live TV|GAME|TV streaming service
-Paramount+|Paramount+ Premium|GAME|CBS and Paramount streaming
-Peacock|Peacock Premium|GAME|NBC's streaming service
-Crunchyroll|Mega Fan|GAME|Anime streaming
-MySpace|Top 8|RETRO|Social network where Tom was your friend
-AOL|Dial-up|RETRO|You've got mail
-Yahoo|Yahoo Mail|RETRO|Search engine that turned down buying Google
-Ask Jeeves|Ask.com|RETRO|Search engine with a butler
-Netscape|Navigator|RETRO|The first popular web browser
-Internet Explorer|IE6|RETRO|The browser for downloading other browsers
-Napster|File sharing|RETRO|Free music until Metallica sued
-LimeWire|LimeWire Pro|RETRO|Downloading songs and viruses
-Friendster|Profiles|RETRO|The social network before MySpace
-BlackBerry|BlackBerry Bold|RETRO|Phones with keyboards
-Palm|PalmPilot|RETRO|The original handheld organizer
-Zune|Zune HD|RETRO|Microsoft's iPod killer
+Boeing|737 MAX|FLOP|Planes, rockets and the Starliner capsule
+Hostess|Twinkies|FLOP|Snack company that went bankrupt and came back
 Blockbuster|Late fees|RETRO|Video rental chain that passed on Netflix
-Nokia|3310|RETRO|The indestructible phone
-Motorola|Razr|RETRO|The flip phone everyone wanted
+Kodak|Disposable camera|RETRO|Film cameras
+Polaroid|Instant camera|RETRO|Shake it like a Polaroid picture
 Tamagotchi|Tamagotchi|RETRO|Digital pet on a keychain
-Atari|Atari 2600|RETRO|The original video game console
-Sega|Genesis|RETRO|Sonic and the console wars
+Furby|Furby|RETRO|Toy that talked at night
+Beanie Babies|Beanie Baby|RETRO|Plush toys people thought were retirement plans
+AOL|Dial-up|RETRO|You've got mail
+MySpace|Top 8|RETRO|Social network where Tom was your friend
+Nokia|3310|RETRO|The indestructible phone
+BlackBerry|BlackBerry Bold|RETRO|Phones with keyboards
+Motorola|Razr|RETRO|The flip phone everyone wanted
 RadioShack|Batteries|RETRO|Electronics store at the mall
-Encarta|Encarta '95|RETRO|CD-ROM encyclopedia
-MapQuest|Printed directions|RETRO|Driving directions you printed out
-Winamp|Winamp|RETRO|It really whips the llama's ass
-GeoCities|Homepage|RETRO|Homepages with under construction GIFs
-Hotmail|Hotmail|RETRO|Email from 1996
-Kazaa|File sharing|RETRO|File sharing after Napster
-Cortana|Cortana|RETRO|Microsoft's forgotten voice assistant
-Siri|Siri|BIG|Apple's voice assistant
-Alexa|Echo Dot|BIG|Amazon's voice assistant
-Fast|One-click checkout|FLOP|Checkout startup that burned $120 million in two years
-Ozy Media|Ozy|FLOP|Media startup whose founder was convicted of fraud
-BitConnect|Lending program|FLOP|Crypto lending scheme famous for "BitConneeeect"
-Groupon|Daily deals|RETRO|Daily deals that filled your inbox
+Zune|Zune|RETRO|Microsoft's iPod killer
+iPod|iPod|RETRO|1,000 songs in your pocket
+Walkman|Walkman|RETRO|Sony's portable cassette player
+Napster|File sharing|RETRO|Free music until Metallica sued
 Snuggie|Snuggie|RETRO|The blanket with sleeves
-Sleep Number|Smart bed|WELL|Smart bed that tracks your sleep score
-Hydrow|Rowing machine|WELL|Rowing machine with a screen
-Tushy|Bidet attachment|DTC|Bidets with a sense of humor
-Squatty Potty|Toilet stool|DTC|Toilet stool from a unicorn ad
-Lemme|Gummies|DTC|Kourtney Kardashian's supplement gummies
-Beis|Weekender bag|DTC|Travel bags from Shay Mitchell
-Cotopaxi|Del Día backpack|DTC|Colorful outdoor gear
+Pogs|Slammer|RETRO|Cardboard discs from the 90s
+Trapper Keeper|Binder|RETRO|The binder every 90s kid wanted
+Lisa Frank|Folder|RETRO|Rainbow leopard school supplies
+Bop It|Bop It|RETRO|Bop it, twist it, pull it
+Easy-Bake Oven|Oven|RETRO|Baking with a lightbulb
+Game Boy|Game Boy|RETRO|Nintendo's handheld
+Atari|Atari 2600|RETRO|The original video game console
+Nissan|Altima|CARS|The car with the most confident drivers on the road
+Volvo|XC90|CARS|Safe, boxy Swedish cars
+Jaguar|Type 00|CARS|British luxury cars with a confusing rebrand
+Mazda|Miata|CARS|Tiny convertible for fun weekends
+Panda Express|Orange Chicken|FOOD|Mall Chinese food
+Culver's|ButterBurger|FOOD|Midwest burgers and frozen custard
+Whataburger|Patty melt|FOOD|Texas burgers people will defend
+Benihana|Hibachi|FOOD|The onion volcano
+Golden Corral|Chocolate fountain|FOOD|Buffet with a chocolate fountain
+Kit Kat|Kit Kat|SNACK|Have a break
+Snickers|Snickers|SNACK|You're not you when you're hungry
+Cheez-It|Cheez-It|SNACK|Square cheese crackers
+Funyuns|Funyuns|SNACK|Onion rings, but chips
+Gushers|Gushers|SNACK|Fruit snacks that burst
+Totino's|Pizza Rolls|SNACK|Pizza rolls hotter than the sun
+Kroger|Kroger Plus|SHOP|Grocery store
+Publix|Pub Sub|SHOP|Florida groceries and legendary subs
+Aldi|Aisle of Shame|SHOP|Groceries and a random middle aisle
+Ace Hardware|Helpful hardware|SHOP|The helpful place
+Discover|Cashback card|MONEY|Credit card with cashback
+Western Union|Money transfer|MONEY|Sending money abroad
+Sandals|All-inclusive|TRAVEL|All-inclusive couples resorts
+Allegiant|Vegas flights|TRAVEL|Budget flights to Vegas
+Barstool Sports|Pizza reviews|PLAY|Sports media and one-bite pizza reviews
+LIV Golf|Tournament|PLAY|The golf league that poached the PGA
+Topgolf|Bay|PLAY|Golf for people who don't golf
+Dave & Buster's|Power card|PLAY|Arcade with a bar
+AMC Theatres|A-List|PLAY|Movie theaters and meme stock
+Ticketmaster|Verified Fan|PLAY|Concert tickets plus a lot of fees
+Zyn|Nicotine pouches|HOME|Nicotine pouches everywhere
+Mr. Clean|Magic Eraser|HOME|The bald guy who cleans
+WD-40|Spray|HOME|Fixes every squeak
+Forever 21|Store closing sale|FLOP|Fast fashion chain that went bankrupt twice
+Rite Aid|Pharmacy|FLOP|Pharmacy chain that closed its stores
+Sharper Image|Gadgets|RETRO|Mall gadget store with massage chairs
+Hollywood Video|Rental|RETRO|Blockbuster's rival

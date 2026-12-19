@@ -7,6 +7,7 @@ const siByTitle = new Map(siArr.map(i => [i.title.toLowerCase(), i]));
 const siBySlug = new Map(siArr.map(i => [i.slug || siSlug(i.title), i]));
 const lines = fs.readFileSync('companies.txt','utf8').split('\n').filter(l => l && !l.startsWith('#'));
 const OVERRIDE = {
+  'United':'unitedairlines','Southwest':'southwestairlines','Aldi':'aldisud',
   'xAI':'x-ai','Strategy':'microstrategy','Solana Labs':'solana','Virgin Galactic':'virgin','ChatGPT':'openai-icon','Microsoft Excel':'microsoft-icon','Microsoft PowerPoint':'microsoft-icon','Microsoft Outlook':'microsoft-icon','Google Glass':'google-icon','Google Pixel':'google-icon','HBO Max':'hbo','Riot Games':'riot','Kraken':'kraken','Yahoo':'yahoo','Cash App':'cashapp','Anthropic':'anthropic-icon','Perplexity':'perplexity-icon','DeepSeek':'deepseek-icon','Tesla Optimus':'tesla','Amazon Flex':'aws','Starlink':'spacex','Siri':'apple','Alexa':'amazonalexa','Meta Quest':'meta-icon','Uber Eats':'ubereats','NYT Games':'newyorktimes','Chess.com':'chessdotcom','Electronic Arts':'ea',
   'Amazon Web Services':'aws','Microsoft Teams':'microsoft-teams','Google Workspace':'google-workspace','Visual Studio Code':'visual-studio-code',
   'Monday.com':'monday-icon','Google Cloud':'google-cloud','Meta':'meta-icon','X':'x','Power BI':'microsoft-power-bi','Microsoft Excel':'microsoft-excel',

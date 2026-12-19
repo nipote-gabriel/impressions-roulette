@@ -1,0 +1,365 @@
+# Name|hex — color for brands without a logo file (approximate brand colors)
+Mercedes-Benz|#1f1f1f
+Dodge|#c8102e
+Harley-Davidson|#f26f21
+Rivian|#f5a623
+Hummer|#1a1a1a
+Lexus|#1a1a1a
+Waymo|#00b4a0
+CarMax|#053e7b
+Jaguar|#2c2c2c
+Wendy's|#e2203d
+Chick-fil-A|#dd0031
+Popeyes|#f26b21
+Chipotle|#a81612
+Subway|#008c15
+Domino's|#006491
+Pizza Hut|#ee3a43
+Papa John's|#0f7a3a
+Little Caesars|#f26722
+Dunkin'|#ff671f
+Dutch Bros|#003b71
+Panera|#4b7c3f
+Sweetgreen|#0a5a3a
+Cava|#2b5340
+Shake Shack|#1f1f1f
+In-N-Out|#d81b2b
+Five Guys|#e31837
+Raising Cane's|#c8102e
+Wingstop|#006938
+Arby's|#d71920
+Sonic|#e40046
+Dairy Queen|#ee3e42
+Krispy Kreme|#006a4e
+Crumbl|#f9b9c7
+Olive Garden|#5a7236
+Applebee's|#c8102e
+Chili's|#c8102e
+Denny's|#f6c600
+IHOP|#0060a9
+Waffle House|#f6c600
+Cheesecake Factory|#6b4e2e
+Buffalo Wild Wings|#ffc600
+Hooters|#f26522
+Red Lobster|#c8102e
+White Castle|#1d4f91
+Jack in the Box|#e31837
+Jersey Mike's|#003e7e
+Tim Hortons|#c8102e
+Chuck E. Cheese|#6d2077
+Panda Express|#d0021b
+Culver's|#005daa
+Whataburger|#f47b20
+Benihana|#c8102e
+Golden Corral|#c8102e
+Poppi|#ff5c8a
+Olipop|#2fa36b
+Liquid Death|#1a1a1a
+Prime|#5b2c83
+Celsius|#e4002b
+Bang|#111111
+Pepsi|#004b93
+Dr Pepper|#711f25
+Mountain Dew|#4caf2b
+Sprite|#00a650
+Gatorade|#f57c00
+Arizona|#00a5a8
+Capri Sun|#0079c1
+LaCroix|#00a0df
+Topo Chico|#e2b533
+Fiji|#0072bc
+Smartwater|#5ba4cf
+Liquid IV|#0a4ea3
+Athletic Brewing|#1e3a5f
+White Claw|#1a1a1a
+Twisted Tea|#f39c12
+Bud Light|#0a58a8
+Coors Light|#9fc6e7
+Modelo|#002f6c
+Corona|#0a3a7a
+Guinness|#1a1a1a
+Fireball|#d7261e
+Casamigos|#1a1a1a
+Tito's|#a8892b
+Jägermeister|#0d4a2d
+Four Loko|#6a1b9a
+Smirnoff Ice|#c8102e
+Yerba Madre|#3a7d44
+Nespresso|#3e2a1e
+Keurig|#1a1a1a
+Oatly|#1a1a1a
+Stanley|#2f6b4f
+Owala|#8a5cf6
+Doritos|#e4002b
+Cheetos|#f47b20
+Takis|#5e2a84
+Lay's|#f8c100
+Pringles|#d61f26
+Goldfish|#f47b20
+Oreo|#0a2d8c
+Lunchables|#e31837
+Lunchly|#2d7ff9
+Feastables|#1d8cf8
+Kraft|#0067b1
+Hot Pockets|#d71920
+Pop-Tarts|#0076c0
+Lucky Charms|#e31837
+Cinnamon Toast Crunch|#8b4513
+Cap'n Crunch|#00539f
+Hershey's|#4b2e1e
+Reese's|#f47b20
+M&M's|#6b3a2a
+Skittles|#e31837
+Twinkies|#f5c400
+Little Debbie|#00a0dd
+Spam|#00447c
+Heinz|#c8102e
+Hidden Valley|#1f7a3a
+Uncrustables|#e31837
+Slim Jim|#e31837
+Chobani|#1a1a1a
+Ben & Jerry's|#2a6db5
+Beyond Meat|#1a7f3c
+Impossible Foods|#d6001c
+Magic Spoon|#7f5af0
+Kodiak|#6b4226
+Graza|#3e7d3a
+Kit Kat|#d71920
+Snickers|#4a2a1e
+Cheez-It|#e31837
+Funyuns|#2f7d32
+Gushers|#e4007c
+Totino's|#e31837
+Trader Joe's|#c8102e
+Walmart|#0071ce
+Costco|#e31837
+Amazon|#ff9900
+Whole Foods|#00674b
+Home Depot|#f96302
+Lowe's|#004990
+Best Buy|#0046be
+CVS|#cc0000
+Walgreens|#e31837
+Dollar Tree|#00843d
+Dollar General|#f9d71c
+Sephora|#1a1a1a
+Ulta|#f47b20
+Bath & Body Works|#1d3c6e
+Victoria's Secret|#e1a6bb
+Abercrombie|#1a1a1a
+American Eagle|#1f3a68
+Old Navy|#00387b
+Gap|#002f6c
+Nordstrom|#1a1a1a
+TJ Maxx|#c8102e
+HomeGoods|#e31837
+Spirit Halloween|#f47b20
+Build-A-Bear|#ec008c
+Hobby Lobby|#f47b20
+Petco|#0067b1
+Chewy|#1c49c2
+7-Eleven|#008061
+Wawa|#c8102e
+Sheetz|#c8102e
+Buc-ee's|#ffcc00
+QVC|#1a1a1a
+Barnes & Noble|#1f5a3c
+Shein|#1a1a1a
+Temu|#fb7701
+Kroger|#004990
+Publix|#3e8a3a
+Ace Hardware|#d40029
+Hoka|#1a73e8
+On|#1a1a1a
+Crocs|#6ab023
+Ugg|#1a1a1a
+Lululemon|#d22030
+Skims|#a08778
+Gymshark|#1a1a1a
+Vuori|#1a1a1a
+Patagonia|#1a1a1a
+Carhartt|#d88c1c
+Levi's|#c8102e
+Supreme|#e31837
+Gucci|#1a1a1a
+Louis Vuitton|#6b4e2e
+Balenciaga|#1a1a1a
+Ralph Lauren|#041e42
+Vineyard Vines|#ef7ea8
+Fashion Nova|#1a1a1a
+Allbirds|#1a1a1a
+Warby Parker|#1f4e79
+Ray-Ban|#e31837
+Rolex|#006039
+Casio|#1a1a1a
+Fenty Beauty|#1a1a1a
+Rare Beauty|#c8838f
+Kylie Cosmetics|#e1a6bb
+Glossier|#f4c3c3
+Drunk Elephant|#f68b1f
+The Ordinary|#1a1a1a
+CeraVe|#0067b1
+Olaplex|#1a1a1a
+Dove|#1c3f94
+Axe|#1a1a1a
+Old Spice|#c8102e
+Dr. Squatch|#2f5233
+Manscaped|#1a1a1a
+Dollar Shave Club|#1a1a1a
+Gillette|#00539b
+Bombas|#1f3a68
+Figs|#1a1a1a
+Yeezy|#8a7f70
+Bumble|#ffc629
+Hinge|#1a1a1a
+Microsoft Excel|#217346
+PowerPoint|#d24726
+Neuralink|#1a1a1a
+Roomba|#3a3a3a
+Life360|#6c3df4
+Cameo|#7b3fe4
+Clippy|#1a1a1a
+Alexa|#00caff
+Capital One|#004977
+Charles Schwab|#00a0df
+Fidelity|#368727
+Vanguard|#96151d
+Rocket Mortgage|#c8102e
+Affirm|#4a4af4
+Credit Karma|#00a63f
+TurboTax|#d52b1e
+H&R Block|#14aa40
+Geico|#004b8d
+Progressive|#0077c8
+State Farm|#e31837
+Allstate|#003da5
+Liberty Mutual|#1a1446
+Discover|#ff6000
+Western Union|#ffdd00
+Spirit Airlines|#ffec00
+Frontier|#006341
+Holiday Inn|#007a3d
+Motel 6|#0a3d91
+Carnival|#e31837
+Royal Caribbean|#002d72
+Disney World|#113ccf
+Universal Studios|#0a2a6b
+Six Flags|#003da5
+Hertz|#ffd100
+Enterprise|#009a44
+Greyhound|#0067b1
+Amtrak|#005e9d
+Sandals|#00857c
+Allegiant|#f68d2e
+ESPN|#d00000
+NFL|#013369
+NASCAR|#ffd659
+PGA Tour|#00205b
+DraftKings|#53d337
+FanDuel|#1493ff
+Disney+|#113ccf
+Hulu|#1ce783
+Peacock|#1a1a1a
+Pixar|#1a1a1a
+Hallmark|#5a2d82
+Nickelodeon|#ff7900
+Cartoon Network|#1a1a1a
+Xbox|#107c10
+Nintendo|#e60012
+Call of Duty|#1a1a1a
+Minecraft|#5d8d3e
+Pokémon|#ffcb05
+Lego|#d01012
+Barbie|#e0218a
+Monopoly|#ed1c24
+Nerf|#f58025
+Hot Wheels|#f47b20
+Funko|#1c75bc
+Barstool Sports|#1a1a1a
+LIV Golf|#1a1a1a
+Topgolf|#0068b1
+Dave & Buster's|#e31837
+AMC Theatres|#e31837
+AG1|#1f4d2b
+Hims & Hers|#1a1a1a
+Ro|#1a1a1a
+Ozempic|#0067b1
+Planet Fitness|#5c2d91
+Equinox|#1a1a1a
+SoulCycle|#ffd200
+Orangetheory|#f47b20
+CrossFit|#1a1a1a
+WeightWatchers|#1e2a78
+Noom|#f26b21
+Calm|#2a6cd5
+BetterHelp|#2f8f4e
+Huel|#1a1a1a
+Goop|#1a1a1a
+Oura|#1a1a1a
+Whoop|#1a1a1a
+23andMe|#c51e78
+Theragun|#1a1a1a
+Casper|#1d2a4f
+Purple|#6c4ab6
+Tempur-Pedic|#003a70
+Sleep Number|#00205b
+MyPillow|#0a5eb0
+Squatty Potty|#00a0dd
+Tushy|#f26b3a
+Dyson|#7b2f9e
+Instant Pot|#1a1a1a
+Ninja|#1a1a1a
+Clorox|#005daa
+Febreze|#00a0df
+Lysol|#0067b1
+Charmin|#0060a9
+Scrub Daddy|#f9d71c
+Swiffer|#00843d
+OxiClean|#0067b1
+ShamWow|#f47b20
+Magic Bullet|#c0c0c0
+George Foreman|#c8102e
+Yankee Candle|#1a1a1a
+Zyn|#1a3a6b
+Mr. Clean|#00843d
+WD-40|#005daa
+FTX|#11a9bc
+Theranos|#1a1a1a
+WeWork|#1a1a1a
+Fyre Festival|#e8562a
+Juicero|#5cb85c
+Quibi|#ff5a5f
+Enron|#c8102e
+MoviePass|#e31837
+Pets.com|#e31837
+Bed Bath & Beyond|#003da5
+Toys "R" Us|#0072bc
+Sears|#00539f
+New Coke|#c8102e
+Crystal Pepsi|#7fb2e5
+Segway|#1a1a1a
+Humane|#1a1a1a
+Juul|#1a1a1a
+Silicon Valley Bank|#0067b1
+Nikola|#1a1a1a
+Hostess|#e31837
+Forever 21|#f6d100
+Rite Aid|#0071bc
+Blockbuster|#0b4ea2
+Polaroid|#1a1a1a
+Tamagotchi|#ec008c
+Furby|#6c3db8
+Beanie Babies|#e31837
+AOL|#1a1a1a
+RadioShack|#c8102e
+Zune|#f47b20
+iPod|#a6a6a6
+Snuggie|#2a6db5
+Pogs|#f47b20
+Trapper Keeper|#00a0dd
+Lisa Frank|#e4007c
+Bop It|#7f3fbf
+Easy-Bake Oven|#e31837
+Game Boy|#8b8f86
+Sharper Image|#1a1a1a
+Hollywood Video|#c8102e
